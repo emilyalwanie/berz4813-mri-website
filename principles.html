@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>Operating Principles &amp; fMRI | BERZ4813 MRI &amp; fMRI</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">BERZ4813 MRI &amp; fMRI</a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="principles.html" aria-current="page">Principles &amp; fMRI</a>
+        <a href="clinical-safety.html">Clinical &amp; Safety</a>
+        <a href="emerging-ai.html">AI &amp; Emerging Tech</a>
+        <a href="sustainability.html">Sustainability &amp; SDG 12</a>
+        <a href="references.html">References</a>
+        <a href="team.html">Team</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <header class="post-header">
+      <p class="post-meta">Section 1 | Author: Nur Emily Alwanie Binti Muhamad Ikhwan (B122410763)</p>
+      <h1>Operating Principles of Structural MRI and Functional MRI (BOLD)</h1>
+      <p class="post-lead">
+        How superconducting magnetic fields, radiofrequency pulses, spatial gradients, and blood oxygenation changes produce non-ionising anatomical and functional brain images.
+      </p>
+    </header>
+
+    <h2 id="sec-physics">1. How Magnetic Fields and Radiofrequency Signals Form an MRI Image</h2>
+    <p>
+      Magnetic Resonance Imaging exploits the magnetic properties of abundant <strong>hydrogen protons (<sup>1</sup>H)</strong> inside body water and fat without using ionising radiation. Three coordinated electromagnetic subsystems work together during every examination:
+    </p>
+    <ol>
+      <li><strong>Static superconducting magnetic field (<em>B</em><sub>0</sub>, commonly 1.5 T or 3.0 T):</strong> Superconducting niobium-titanium coils cooled near 4.2 K by liquid helium generate a strong uniform magnetic field. Inside <em>B</em><sub>0</sub>, hydrogen proton spins align parallel or anti-parallel to the bore axis and precess at the resonant <strong>Larmor frequency</strong> (63.87 MHz at 1.5 T; 127.74 MHz at 3.0 T).</li>
+      <li><strong>Radiofrequency (RF) excitation (<em>B</em><sub>1</sub>) and tissue relaxation:</strong> A short RF pulse matched to the Larmor frequency tips the net longitudinal magnetisation into the transverse plane. Once the RF pulse stops, spins relax via two independent pathways: <strong>T<sub>1</sub> (spin-lattice longitudinal recovery)</strong> and <strong>T<sub>2</sub> / T<sub>2</sub>* (spin-spin transverse dephasing)</strong>. Precessing transverse magnetisation induces small voltages in receiver coils. Because fat, cerebrospinal fluid (CSF), grey matter, white matter, and tumours differ in T<sub>1</sub> and T<sub>2</sub> times, choosing repetition time (TR) and echo time (TE) generates distinct multi-parametric soft-tissue contrast.</li>
+      <li><strong>Spatial gradient coils (<em>G<sub>x</sub>, G<sub>y</sub>, G<sub>z</sub></em>) and k-space reconstruction:</strong> Rapidly switched linear magnetic gradients slightly vary local field strength across the body, encoding slice position, phase, and frequency into spatial frequency coordinates (<strong>k-space</strong>). Applying an inverse 2D or 3D Fast Fourier Transform (FFT) converts k-space data into cross-sectional anatomical slices.</li>
+    </ol>
+
+    <div class="equation">
+      Larmor Precession: &omega;<sub>0</sub> = &gamma; &middot; B<sub>0</sub> &nbsp;&nbsp;(for <sup>1</sup>H, &gamma; / 2&pi; = 42.58 MHz/T)
+    </div>
+
+    <h2 id="sec-bold">2. What Is Functional MRI (fMRI / BOLD)?</h2>
+    <p>
+      Structural MRI maps anatomy, whereas <strong>functional MRI (fMRI)</strong> maps dynamic brain activity non-invasively using <strong>Blood-Oxygen-Level-Dependent (BOLD)</strong> contrast. When a patient performs a motor, visual, or language task, neural firing in the active cortex triggers <em>neurovascular coupling</em>: local arterial oxygenated blood flow rises faster than metabolic oxygen consumption.
+    </p>
+    <p>
+      The signal change relies on blood's magnetic susceptibility. <strong>Oxyhaemoglobin is diamagnetic</strong> and barely disturbs local magnetic field uniformity, whereas <strong>deoxyhaemoglobin is paramagnetic</strong> and accelerates transverse spin dephasing. As regional blood flow flushes out deoxyhaemoglobin, local field inhomogeneity drops, T<sub>2</sub>* lengthens, and the T<sub>2</sub>*-weighted gradient-echo Echo-Planar Imaging (EPI) signal rises by roughly <strong>1% to 5%</strong>. Statistical comparison between task and rest periods overlays active functional regions onto structural brain images without injecting radiotracers.
+    </p>
+
+    <figure id="fig-1-1">
+      <img src="assets/diagrams/mri-fmri-bold.svg" alt="Two-panel diagram showing left: concentric MRI B0 superconducting magnet, gradient coils, RF coils, and k-space FFT pipeline; right: fMRI BOLD hemodynamic pathway from neural firing to increased oxyhemoglobin and longer T2-star signal.">
+      <figcaption>
+        <strong>Figure 1.1.</strong> Structural MRI subsystems and k-space reconstruction pipeline (left) paired with the fMRI Blood-Oxygen-Level-Dependent (BOLD) neurovascular contrast pathway (right). Author-created diagram (Nur Emily Alwanie Binti Muhamad Ikhwan, 2026).
+      </figcaption>
+    </figure>
+
+    <h2 id="sec-sequences">3. Common Clinical Pulse Sequences</h2>
+    <ul>
+      <li><strong>T<sub>1</sub>-weighted imaging (short TR, short TE):</strong> Fat appears bright and CSF dark; suited for anatomical detail and post-contrast lesion enhancement.</li>
+      <li><strong>T<sub>2</sub>-weighted and FLAIR imaging (long TR, long TE):</strong> Water and tissue oedema appear bright; FLAIR suppresses free CSF signal to reveal periventricular plaques and brain tumours clearly.</li>
+      <li><strong>Diffusion-Weighted Imaging (DWI) and Diffusion Tensor Imaging (DTI):</strong> Tracks random Brownian motion of water molecules to detect hyperacute ischaemic stroke within minutes and map white-matter nerve tracts.</li>
+    </ul>
+
+    <div class="fill-in">
+      <p class="fill-in-label">[Student Input: Author Note (Nur Emily Alwanie Binti Muhamad Ikhwan)]</p>
+      <p>
+        Optional: Add 2 to 3 sentences in your own words explaining which MRI physics concept (such as k-space encoding, T1/T2 weighting, or BOLD contrast) connects most closely to your BERZ4813 lecture topics.
+      </p>
+    </div>
+
+    <nav class="post-nav" aria-label="Page navigation">
+      <a href="index.html">&larr; Home</a>
+      <a href="clinical-safety.html">Next: Clinical Uses &amp; Safety &rarr;</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>BERZ4813 Medical Imaging and Image Processing, UTeM FTKEK (2026/2027).</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

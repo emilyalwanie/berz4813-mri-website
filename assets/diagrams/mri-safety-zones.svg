@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" role="img" aria-labelledby="mri2-title mri2-desc">
+  <title id="mri2-title">Figure 2.1. ACR Four-Zone MRI Safety Architecture and Image Quality Trade-Offs</title>
+  <desc id="mri2-desc">Two-panel diagram showing left: ACR MRI Safety Zones I through IV from public access to the always-on magnet room with ferromagnetic screening; right: MRI image quality trade-off triangle linking SNR, spatial resolution, and acquisition time.</desc>
+
+  <rect width="920" height="390" fill="#ffffff"/>
+  <line x1="24" y1="44" x2="896" y2="44" stroke="#18181b" stroke-width="2"/>
+  <text x="24" y="30" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#18181b">Figure 2.1. ACR Four-Zone MRI Safety Governance (ref. 8) and Image Quality Trade-Off</text>
+
+  <!-- Left Panel: ACR Zones I-IV -->
+  <rect x="24" y="60" width="510" height="308" fill="#fafafa" stroke="#e4e4e7"/>
+  <text x="40" y="84" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#18181b">A. ACR Four-Zone Physical Access Control</text>
+
+  <!-- Nested zones -->
+  <rect x="44" y="100" width="470" height="250" fill="#ffffff" stroke="#d4d4d8" stroke-width="1.5"/>
+  <text x="58" y="120" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#52525b">Zone I: General Public (Hallways, Entrance)</text>
+  <text x="58" y="135" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#71717a">Unrestricted access; no magnetic hazard</text>
+
+  <rect x="64" y="148" width="430" height="186" fill="#f4f4f5" stroke="#a1a1aa" stroke-width="1.5"/>
+  <text x="78" y="168" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#3f3f46">Zone II: Reception &amp; Screening Interface</text>
+  <text x="78" y="183" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#52525b">Implant history, metal questionnaire &amp; changing area</text>
+
+  <rect x="84" y="196" width="390" height="122" fill="#f0f7f6" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="98" y="216" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f766e">Zone III: Restricted Control Room (Keycard / Lock)</text>
+  <text x="98" y="231" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#3f3f46">MR personnel supervision; final ferromagnetic check</text>
+
+  <rect x="108" y="244" width="342" height="60" fill="#18181b"/>
+  <text x="279" y="268" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">Zone IV: Magnet Room (B0 Always On, 24/7)</text>
+  <text x="279" y="287" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#d4d4d8">Projectile hazard | SAR heating limit | &gt;100 dB ear protection</text>
+
+  <!-- Right Panel: Quality Trade-off Triangle -->
+  <rect x="554" y="60" width="342" height="308" fill="#fafafa" stroke="#e4e4e7"/>
+  <text x="570" y="84" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#18181b">B. MRI Quality vs. Time Trade-Off</text>
+
+  <polygon points="725,124 612,262 838,262" fill="#f0f7f6" stroke="#0f766e" stroke-width="2"/>
+
+  <rect x="655" y="102" width="140" height="30" fill="#18181b"/>
+  <text x="725" y="121" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">Signal-to-Noise (SNR)</text>
+
+  <rect x="570" y="246" width="132" height="32" fill="#0f766e"/>
+  <text x="636" y="266" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">Spatial Resolution</text>
+
+  <rect x="748" y="246" width="132" height="32" fill="#0f766e"/>
+  <text x="814" y="266" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">Scan Time / Energy</text>
+
+  <text x="725" y="206" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#18181b">Hardware &amp; AI</text>
+  <text x="725" y="222" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#3f3f46">DL recon shifts</text>
+  <text x="725" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#3f3f46">this limit (ref. 7)</text>
+
+  <rect x="572" y="294" width="306" height="58" fill="#ffffff" stroke="#e4e4e7"/>
+  <line x1="572" y1="294" x2="572" y2="352" stroke="#18181b" stroke-width="3"/>
+  <text x="584" y="313" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#18181b">Key Practical Constraint:</text>
+  <text x="584" y="329" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#3f3f46">Smaller voxels cut SNR, requiring longer scans,</text>
+  <text x="584" y="343" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#3f3f46">which increases motion artifacts &amp; active kWh.</text>
+</svg>

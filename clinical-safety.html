@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>Clinical Applications, Image Quality &amp; Safety | BERZ4813 MRI &amp; fMRI</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">BERZ4813 MRI &amp; fMRI</a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="principles.html">Principles &amp; fMRI</a>
+        <a href="clinical-safety.html" aria-current="page">Clinical &amp; Safety</a>
+        <a href="emerging-ai.html">AI &amp; Emerging Tech</a>
+        <a href="sustainability.html">Sustainability &amp; SDG 12</a>
+        <a href="references.html">References</a>
+        <a href="team.html">Team</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <header class="post-header">
+      <p class="post-meta">Section 2 | Author: Nirosh Nair A/L Thilagar (B122410160, S1/1)</p>
+      <h1>Clinical Applications, Image Quality and Safety Constraints</h1>
+      <p class="post-lead">
+        Where MRI and fMRI deliver clear diagnostic value, what governs image quality and scan duration, and why strict physical, thermal, and contrast safety controls are mandatory.
+      </p>
+    </header>
+
+    <h2 id="sec-clinical">1. Clinical Applications</h2>
+    <h3>1.1 Neuro-Oncology and Pre-Surgical Functional Brain Mapping</h3>
+    <p>
+      Multi-parametric brain MRI (T<sub>1</sub>, T<sub>2</sub>, FLAIR, DWI) delineates tumour boundaries, demyelinating plaques, and hyperacute stroke. Before resecting brain tumours or epileptic foci, clinicians combine structural MRI with task-based BOLD fMRI and DTI tractography to locate eloquent motor and language cortices (Broca and Wernicke areas).
+    </p>
+    <p>
+      <strong>Why MRI/fMRI is appropriate:</strong> Unlike CT, MRI suffers no beam-hardening artifacts from dense skull bone, exposes patients to zero ionising radiation, and maps functional brain areas non-invasively without radiotracers.
+    </p>
+
+    <h3>1.2 Musculoskeletal (MSK), Spine and Cardiac Soft-Tissue Imaging</h3>
+    <p>
+      MRI evaluates anterior cruciate ligament (ACL) and meniscal tears, intervertebral disc herniation with nerve-root compression, and myocardial fibrosis or viability in cardiac MRI.
+    </p>
+    <p>
+      <strong>Why MRI is appropriate:</strong> Adjustable T<sub>1</sub>/T<sub>2</sub> weighting directly separates cartilage, ligaments, bone-marrow oedema, spinal cord parenchyma, and scar tissue that planar X-ray misses and CT differentiates poorly without invasive arthrography.
+    </p>
+
+    <h2 id="sec-quality">2. Image Quality Factors and Artifacts</h2>
+    <ul>
+      <li><strong>Signal-to-Noise Ratio (SNR) and spatial resolution:</strong> SNR scales roughly linearly with static field strength (<em>B</em><sub>0</sub>) and voxel volume, and improves when multi-channel phased-array receiver coils sit close to anatomy. Making voxels smaller improves spatial sharpness but lowers SNR, forcing longer acquisition times unless hardware or AI reconstruction compensates.</li>
+      <li><strong>Common artifacts:</strong> Long exam durations (20 to 60 minutes) make MRI sensitive to patient movement, respiratory, and cardiac ghosting artifacts. Metallic implants and air-tissue boundaries (such as paranasal sinuses) distort the local field (susceptibility artifacts), while fat-water frequency shifts cause chemical-shift misregistration.</li>
+    </ul>
+
+    <figure id="fig-2-1">
+      <img src="assets/diagrams/mri-safety-zones.svg" alt="Two-panel diagram showing left: ACR MRI Safety Zones I through IV from public hallways to the 24/7 always-on magnet room; right: MRI quality trade-off triangle connecting SNR, spatial resolution, and scan time.">
+      <figcaption>
+        <strong>Figure 2.1.</strong> ACR Four-Zone physical safety governance (<a href="references.html#ref-8">ACR, 2024</a>) paired with the MRI SNR, spatial resolution, and scan-time trade-off triangle. Author-created diagram (Nirosh Nair A/L Thilagar, 2026).
+      </figcaption>
+    </figure>
+
+    <h2 id="sec-safety">3. Safety Constraints and Practical Limitations</h2>
+    <div class="note">
+      <p><strong>Mandatory MRI safety controls (<a href="references.html#ref-8">ACR Manual on MR Safety, 2024</a>):</strong></p>
+      <ul>
+        <li><strong>Ferromagnetic projectile ("missile") hazard:</strong> The superconducting <em>B</em><sub>0</sub> magnet stays energised 24 hours a day. Unscreened ferrous items (oxygen cylinders, scissors, wheelchairs) accelerate violently into the bore, requiring strict <strong>ACR Zones I to IV</strong> access control and ferromagnetic detection systems.</li>
+        <li><strong>Implanted medical devices:</strong> Legacy cardiac pacemakers, implantable defibrillators, cochlear implants, ferromagnetic cerebral aneurysm clips, and metallic intraocular fragments risk torque, heating, or malfunction unless verified as MR-Conditional under strict programming rules.</li>
+        <li><strong>RF heating (SAR), nerve stimulation and noise:</strong> Radiofrequency energy warms body tissue and is capped by Specific Absorption Rate (<strong>SAR</strong>, W/kg) limits; conductive skin-to-skin or cable loops can cause RF burns. Rapid gradient switching induces <em>dB/dt</em> peripheral nerve stimulation and acoustic noise exceeding 100 dB, requiring ear protection for every patient.</li>
+        <li><strong>Gadolinium-Based Contrast Agents (GBCAs):</strong> Older linear GBCAs carry nephrogenic systemic fibrosis (NSF) risk in severe kidney impairment and trace tissue retention; modern guidance favours high-stability <strong>macrocyclic GBCAs</strong> with renal screening (<a href="references.html#ref-9">ACR, 2024</a>).</li>
+      </ul>
+    </div>
+
+    <p>
+      <strong>Practical limitations:</strong> Long scan durations limit daily hospital throughput, provoke claustrophobia in some patients, and make MRI unsuitable for unstable emergency trauma patients who require rapid sub-second triage. RF-shielded room construction, cryogen siting, and electricity costs also make MRI costly to install and maintain.
+    </p>
+
+    <div class="fill-in">
+      <p class="fill-in-label">[Student Input: Author Note (Nirosh Nair A/L Thilagar)]</p>
+      <p>
+        Optional: Add 2 to 3 sentences in your own words discussing why strict MR safety screening and reducing patient motion/repeat scans protect both patients and hospital resources.
+      </p>
+    </div>
+
+    <nav class="post-nav" aria-label="Page navigation">
+      <a href="principles.html">&larr; Previous: Principles &amp; fMRI</a>
+      <a href="emerging-ai.html">Next: AI &amp; Emerging Tech &rarr;</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>BERZ4813 Medical Imaging and Image Processing, UTeM FTKEK (2026/2027).</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

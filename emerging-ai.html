@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>AI, Emerging Tech &amp; Comparisons | BERZ4813 MRI &amp; fMRI</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">BERZ4813 MRI &amp; fMRI</a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="principles.html">Principles &amp; fMRI</a>
+        <a href="clinical-safety.html">Clinical &amp; Safety</a>
+        <a href="emerging-ai.html" aria-current="page">AI &amp; Emerging Tech</a>
+        <a href="sustainability.html">Sustainability &amp; SDG 12</a>
+        <a href="references.html">References</a>
+        <a href="team.html">Team</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="wide">
+    <header class="post-header">
+      <p class="post-meta">Section 3 | Author: Poonitthen A/L Krishnamoorthy (B122410753)</p>
+      <h1>Emerging MRI Technologies, AI/CAD and Comparative Trade-Offs</h1>
+      <p class="post-lead">
+        Current hardware and deep-learning developments improving MRI speed, helium efficiency, and access, plus an honest comparison across MRI field strengths and alternative imaging modalities.
+      </p>
+    </header>
+
+    <h2 id="sec-ai">1. Deep-Learning K-Space Reconstruction and AI/CAD</h2>
+    <ul>
+      <li><strong>Deep-learning accelerated acquisition:</strong> Acquiring fewer k-space lines shortens MRI scans directly, but traditional acceleration increases aliasing and noise. Deep-learning reconstruction models trained on raw k-space and paired reference images recover diagnostic detail from undersampled data. In a clinical interchangeability study of 3 T knee MRI published in the <em>American Journal of Roentgenology</em> (fastMRI), Recht et al. found that 4-fold accelerated deep-learning reconstructions were diagnostically interchangeable with standard clinical sequences for detecting meniscal, ligament, and cartilage abnormalities while cutting acquisition time (<a href="references.html#ref-7">Recht et al., 2020</a>). Commercial implementations include GE AIR Recon DL and Siemens Deep Resolve (<a href="references.html#ref-13">Siemens Healthineers, 2024 [Manufacturer Technical Information]</a>; <a href="references.html#ref-14">GE HealthCare, 2023 [Manufacturer Technical Information]</a>).</li>
+      <li><strong>Automated AI/CAD quantification:</strong> Deep-learning segmentation tools automate brain lesion volumetry in multiple sclerosis, hippocampal volume tracking in dementia, and cardiac ventricular ejection fraction calculations, reducing manual contouring time and inter-reader variability.</li>
+    </ul>
+    <p>
+      <strong>Evidence limit:</strong> Aggressive undersampling can occasionally smooth tiny lesions or introduce subtle reconstruction artifacts. Clinical adoption requires task-specific phantom quality assurance and radiologist validation before changing standard protocols.
+    </p>
+
+    <h2 id="sec-hardware">2. Sealed Low-Helium Magnets and High-Performance 0.55 T MRI</h2>
+    <ul>
+      <li><strong>Sealed micro-cooling magnets (0.7 L to 7 L helium):</strong> Legacy superconducting MRI scanners bathe coils in roughly 1,500 L of liquid helium and require external roof quench pipes to vent boil-off gas. Modern sealed cryostats cool the magnet using only <strong>0.7 L</strong> (Siemens DryCool) to <strong>7 L</strong> (Philips BlueSeal) of hermetically sealed helium, removing routine helium refills and vent-pipe siting constraints (<a href="references.html#ref-12">Philips Healthcare, 2023 [Manufacturer Technical Information]</a>; <a href="references.html#ref-13">Siemens Healthineers, 2024 [Manufacturer Technical Information]</a>).</li>
+      <li><strong>High-performance 0.55 T low-field MRI:</strong> Combining a lower 0.55 T magnetic field with modern shielded gradients and AI denoising reduces RF heating (SAR), reduces susceptibility distortion near lungs and metallic implants, and lowers magnet weight and room-siting cost (<a href="references.html#ref-6">Campbell-Washburn et al., 2019</a>). This expands MRI feasibility for district clinics and interventional procedures.</li>
+    </ul>
+
+    <figure id="fig-3-1">
+      <img src="assets/diagrams/mri-tech-comparison.svg" alt="Three-column comparison of legacy 1.5 to 3.0 T open-bath helium MRI (~1,500 L helium), modern sealed 1.5 T MRI with deep-learning reconstruction (0.7 to 7 L helium), and modern 0.55 T low-field MRI.">
+      <figcaption>
+        <strong>Figure 3.1.</strong> Comparison of cryogen inventory, scan acceleration, clinical strengths, and operational limits across legacy open-bath MRI, sealed low-helium 1.5 T MRI, and modern 0.55 T low-field MRI. Author-created diagram (Poonitthen A/L Krishnamoorthy, 2026).
+      </figcaption>
+    </figure>
+
+    <h2 id="sec-compare">3. Comparative Analysis: MRI Configurations and Alternative Modalities</h2>
+    <p>
+      No single MRI field strength or imaging modality is universally best. Clinical selection balances spatial/functional detail against safety, speed, cost, and environmental footprint:
+    </p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>System / Context</th>
+            <th>Primary Clinical Strength</th>
+            <th>Key Safety &amp; Practical Limits</th>
+            <th>Energy, Cryogen &amp; Carbon Profile</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>3.0 T MRI / fMRI (Legacy Open-Bath)</strong></td>
+            <td>High baseline SNR for fine neuro-oncology, spectroscopy, and BOLD fMRI</td>
+            <td>Higher SAR heating and metal distortion; ~1,500 L He with quench pipe; high capital &amp; siting cost</td>
+            <td>Highest energy end of MRI range (up to 149.7 to 171.1 MWh/yr; <a href="references.html#ref-2">refs 2, 3</a>); ~17.5 kg CO<sub>2</sub>e/scan mean (<a href="references.html#ref-1">ref. 1</a>)</td>
+          </tr>
+          <tr>
+            <td><strong>1.5 T Sealed MRI + DL Recon</strong></td>
+            <td>Balanced general clinical workhorse (neuro, spine, MSK, cardiac) with faster DL scans</td>
+            <td>Slightly lower intrinsic SNR than 3.0 T; requires replacement cycle (cannot retrofit old magnets)</td>
+            <td>0.7 to 7 L sealed He (<a href="references.html#ref-12">refs 12, 13</a>); overnight off/power-save cuts kWh substantially (<a href="references.html#ref-3">ref. 3</a>)</td>
+          </tr>
+          <tr>
+            <td><strong>0.55 T Modern Low-Field MRI</strong></td>
+            <td>Lung, metal-implant, obese-patient, and wider district-clinic access (<a href="references.html#ref-6">ref. 6</a>)</td>
+            <td>Lower baseline SNR limits ultra-high-resolution neuro fMRI and fast spectroscopy</td>
+            <td>0.7 L sealed He, smaller footprint and lower siting/cooling demand (<a href="references.html#ref-13">ref. 13</a>)</td>
+          </tr>
+          <tr>
+            <td><strong>CT &amp; Ultrasound (Modality Context)</strong></td>
+            <td>CT excels in sub-second acute trauma/stroke; ultrasound excels in live bedside fetal &amp; vascular triage</td>
+            <td>CT delivers ionising dose (~1.6 mSv head, ~7.7 mSv abd/pelvis, <a href="references.html#ref-11">ref. 11</a>); ultrasound blocked by skull bone &amp; lung air</td>
+            <td>Lower carbon than MRI: CT 9.2 kg CO<sub>2</sub>e/scan (1.2 kWh/exam); ultrasound 0.5 kg CO<sub>2</sub>e/scan (<a href="references.html#ref-1">refs 1, 2</a>)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Key Technical Trade-Offs</h3>
+    <ol>
+      <li><strong>Radiation-free soft-tissue detail (MRI) vs. carbon and energy footprint (CT/Ultrasound):</strong> Choosing MRI avoids ionising radiation for children and serial follow-up, yet produces nearly twice CT's per-scan emissions (17.5 vs. 9.2 kg CO<sub>2</sub>e) and 35 times ultrasound's (0.5 kg CO<sub>2</sub>e; <a href="references.html#ref-1">McAlister et al., 2022</a>).</li>
+      <li><strong>Peak SNR at 3.0 T vs. accessibility and lower SAR at 0.55 T / 1.5 T:</strong> High-field 3.0 T units remain preferred for complex neurosurgical fMRI, whereas 0.55 T and sealed 1.5 T units better serve community hospitals and patients with metallic implants (<a href="references.html#ref-6">Campbell-Washburn et al., 2019</a>).</li>
+      <li><strong>Deep-learning scan acceleration vs. validation risk and software cost:</strong> Four-fold accelerated MRI raises patient throughput and lowers active energy per scan (<a href="references.html#ref-7">Recht et al., 2020</a>), but requires licensing budgets and routine phantom QA to guard against subtle lesion smoothing.</li>
+    </ol>
+
+    <div class="fill-in">
+      <p class="fill-in-label">[Student Input: Author Note (Poonitthen A/L Krishnamoorthy)]</p>
+      <p>
+        Optional: Add 2 to 3 sentences in your own words evaluating whether a Malaysian public district hospital should prioritise a sealed 1.5 T unit or a 0.55 T low-field MRI based on the trade-offs above.
+      </p>
+    </div>
+
+    <nav class="post-nav" aria-label="Page navigation">
+      <a href="clinical-safety.html">&larr; Previous: Clinical &amp; Safety</a>
+      <a href="sustainability.html">Next: Sustainability &amp; SDG 12 &rarr;</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>BERZ4813 Medical Imaging and Image Processing, UTeM FTKEK (2026/2027).</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

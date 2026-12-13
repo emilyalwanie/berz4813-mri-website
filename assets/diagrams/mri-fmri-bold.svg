@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" role="img" aria-labelledby="mri1-title mri1-desc">
+  <title id="mri1-title">Figure 1.1. MRI field architecture and fMRI BOLD hemodynamic contrast</title>
+  <desc id="mri1-desc">Two-panel diagram illustrating left: superconducting B0 magnet cryostat, spatial gradient coils, RF excitation coils, and k-space Fourier reconstruction; right: fMRI BOLD mechanism where neural activation increases oxygenated blood flow, lowering paramagnetic deoxyhemoglobin and lengthening T2-star.</desc>
+  <defs>
+    <marker id="m1-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#18181b"/>
+    </marker>
+    <marker id="m1-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="920" height="420" fill="#ffffff"/>
+  <line x1="24" y1="44" x2="896" y2="44" stroke="#18181b" stroke-width="2"/>
+  <text x="24" y="30" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#18181b">Figure 1.1. Structural MRI Subsystems and Functional MRI (BOLD) Contrast Mechanism</text>
+
+  <!-- Panel A -->
+  <rect x="24" y="60" width="430" height="338" fill="#fafafa" stroke="#e4e4e7"/>
+  <text x="40" y="84" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#18181b">A. MRI Hardware and Larmor Encoding (non-ionising)</text>
+
+  <circle cx="152" cy="206" r="92" fill="#18181b"/>
+  <circle cx="152" cy="206" r="72" fill="#52525b" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="152" cy="206" r="52" fill="#0f766e" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="152" cy="206" r="34" fill="#ffffff"/>
+  <text x="152" y="203" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#18181b">Patient</text>
+  <text x="152" y="217" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#3f3f46">1H spins</text>
+
+  <rect x="266" y="108" width="172" height="38" fill="#18181b"/>
+  <text x="276" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#ffffff">B0 Superconducting Coil</text>
+  <text x="276" y="138" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#d4d4d8">0.55 to 3.0 T (4.2 K cryostat)</text>
+
+  <rect x="266" y="156" width="172" height="38" fill="#52525b"/>
+  <text x="276" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#ffffff">Gradient Coils (Gx,Gy,Gz)</text>
+  <text x="276" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#e4e4e7">Slice, phase &amp; freq encoding</text>
+
+  <rect x="266" y="204" width="172" height="38" fill="#0f766e"/>
+  <text x="276" y="220" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#ffffff">RF Coils (B1)</text>
+  <text x="276" y="234" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#f0f7f6">Excites spins; detects T1/T2</text>
+
+  <rect x="266" y="252" width="172" height="44" fill="#ffffff" stroke="#18181b" stroke-width="1.5"/>
+  <text x="276" y="269" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#18181b">k-Space -&gt; DL / 2D FFT</text>
+  <text x="276" y="286" font-family="Consolas, monospace" font-size="10" fill="#0f766e">w0 = gamma * B0</text>
+
+  <rect x="40" y="320" width="398" height="64" fill="#ffffff" stroke="#e4e4e7"/>
+  <line x1="40" y1="320" x2="40" y2="384" stroke="#0f766e" stroke-width="3"/>
+  <text x="52" y="339" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#18181b">Tissue Contrast Mechanism:</text>
+  <text x="52" y="356" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#3f3f46">TR and TE tune T1 (longitudinal) and T2 (transverse)</text>
+  <text x="52" y="372" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#3f3f46">weighting to separate fat, CSF, grey/white matter &amp; tumours.</text>
+
+  <!-- Panel B -->
+  <rect x="470" y="60" width="426" height="338" fill="#fafafa" stroke="#e4e4e7"/>
+  <text x="486" y="84" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#18181b">B. Functional MRI: BOLD Hemodynamic Pathway</text>
+
+  <rect x="492" y="102" width="382" height="48" fill="#18181b"/>
+  <text x="683" y="122" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#ffffff">1. Regional Neural Activity (Motor / Language Task)</text>
+  <text x="683" y="139" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#d4d4d8">Triggers neurovascular coupling in active cortex</text>
+  <line x1="683" y1="150" x2="683" y2="168" stroke="#18181b" stroke-width="1.8" marker-end="url(#m1-ink)"/>
+
+  <rect x="492" y="170" width="382" height="50" fill="#0f766e"/>
+  <text x="683" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#ffffff">2. Over-Compensatory Arterial Blood Flow Surge</text>
+  <text x="683" y="208" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#f0f7f6">Oxy-Hb supply rises faster than oxygen consumption</text>
+  <line x1="683" y1="220" x2="683" y2="238" stroke="#0f766e" stroke-width="1.8" marker-end="url(#m1-teal)"/>
+
+  <rect x="492" y="240" width="184" height="68" fill="#ffffff" stroke="#d4d4d8"/>
+  <text x="584" y="259" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#18181b">Deoxy-Hb (Paramagnetic)</text>
+  <text x="584" y="276" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#3f3f46">Perturbs local B0 field</text>
+  <text x="584" y="294" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#18181b">Concentration drops</text>
+
+  <rect x="690" y="240" width="184" height="68" fill="#f0f7f6" stroke="#0f766e"/>
+  <text x="782" y="259" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0f766e">Oxy-Hb (Diamagnetic)</text>
+  <text x="782" y="276" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#3f3f46">Minimal field distortion</text>
+  <text x="782" y="294" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#0f766e">Local ratio rises</text>
+
+  <line x1="683" y1="308" x2="683" y2="326" stroke="#0f766e" stroke-width="1.8" marker-end="url(#m1-teal)"/>
+
+  <rect x="492" y="328" width="382" height="54" fill="#ffffff" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="683" y="348" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f766e">3. Less Dephasing -&gt; Longer T2* -&gt; +1% to +5% Signal</text>
+  <text x="683" y="367" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#3f3f46">Mapped onto anatomical brain MRI without radiotracers</text>
+</svg>

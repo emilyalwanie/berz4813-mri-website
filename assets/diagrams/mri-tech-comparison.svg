@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" role="img" aria-labelledby="mri3-title mri3-desc">
+  <title id="mri3-title">Figure 3.1. Evolution of MRI Architecture: Legacy Open-Bath vs Sealed Low-Helium and 0.55 T AI-Assisted Systems</title>
+  <desc id="mri3-desc">Three-column technical comparison of legacy 1.5 to 3.0 T open-bath helium MRI (~1,500 L helium), modern sealed low-helium 1.5 T MRI (0.7 to 7 L sealed helium with DL reconstruction), and modern AI-assisted 0.55 T low-field MRI.</desc>
+
+  <rect width="920" height="370" fill="#ffffff"/>
+  <line x1="24" y1="44" x2="896" y2="44" stroke="#18181b" stroke-width="2"/>
+  <text x="24" y="30" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#18181b">Figure 3.1. MRI Hardware and AI Evolution: Cryogen Demand, Speed and Access</text>
+
+  <!-- Col 1: Legacy 1.5-3.0 T -->
+  <rect x="24" y="64" width="276" height="282" fill="#fafafa" stroke="#e4e4e7"/>
+  <rect x="24" y="64" width="276" height="44" fill="#18181b"/>
+  <text x="162" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">Legacy 1.5 to 3.0 T MRI</text>
+  <text x="162" y="99" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#d4d4d8">Conventional Open-Bath Cryostat</text>
+
+  <text x="40" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#18181b">Liquid Helium Inventory</text>
+  <text x="40" y="149" font-family="Consolas, monospace" font-size="11" fill="#3f3f46">~1,500 L (vent pipe required)</text>
+
+  <text x="40" y="180" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#18181b">Measured Energy (refs 2, 3)</text>
+  <text x="40" y="197" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#3f3f46">19.9 kWh/exam; 72% to 91% in</text>
+  <text x="40" y="212" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#3f3f46">nonproductive idle states</text>
+
+  <text x="40" y="242" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#18181b">Strengths &amp; Limits</text>
+  <text x="40" y="259" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#3f3f46">High SNR (3.0 T neuro/fMRI),</text>
+  <text x="40" y="274" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#3f3f46">but high SAR, siting weight &amp;</text>
+  <text x="40" y="289" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#3f3f46">quench helium loss risk.</text>
+
+  <!-- Col 2: Sealed Low-He + DL -->
+  <rect x="322" y="64" width="276" height="282" fill="#f0f7f6" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="322" y="64" width="276" height="44" fill="#0f766e"/>
+  <text x="460" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">Sealed 1.5 T + DL Recon</text>
+  <text x="460" y="99" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#f0f7f6">Micro-Cooling &amp; Undersampled AI</text>
+
+  <text x="338" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#18181b">Liquid Helium Inventory</text>
+  <text x="338" y="149" font-family="Consolas, monospace" font-size="11" fill="#0f766e">0.7 L to 7 L sealed (refs 12, 13)</text>
+
+  <text x="338" y="180" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#18181b">Scan Speed &amp; Power (refs 3, 7)</text>
+  <text x="338" y="197" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#3f3f46">DL recon enables up to 4x faster</text>
+  <text x="338" y="212" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#3f3f46">protocols; overnight off/power-save</text>
+
+  <text x="338" y="242" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#18181b">Strengths &amp; Limits</text>
+  <text x="338" y="259" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#3f3f46">No quench pipe or routine He refills.</text>
+  <text x="338" y="274" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#3f3f46">Requires capital replacement cycle</text>
+  <text x="338" y="289" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#3f3f46">&amp; phantom QA for DL outputs.</text>
+
+  <!-- Col 3: Modern 0.55 T -->
+  <rect x="620" y="64" width="276" height="282" fill="#fafafa" stroke="#e4e4e7"/>
+  <rect x="620" y="64" width="276" height="44" fill="#52525b"/>
+  <text x="758" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">Modern 0.55 T Low-Field</text>
+  <text x="758" y="99" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#e4e4e7">High-Performance Accessible MRI</text>
+
+  <text x="636" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#18181b">Cryogen &amp; Siting</text>
+  <text x="636" y="149" font-family="Consolas, monospace" font-size="11" fill="#3f3f46">0.7 L sealed He; lighter footprint</text>
+
+  <text x="636" y="180" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#18181b">Clinical Niche (ref. 6)</text>
+  <text x="636" y="197" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#3f3f46">Lower SAR heating, reduced metal</text>
+  <text x="636" y="212" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#3f3f46">implant &amp; lung air artifacts</text>
+
+  <text x="636" y="242" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#18181b">Strengths &amp; Limits</text>
+  <text x="636" y="259" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#3f3f46">Wider clinic access &amp; lower cost,</text>
+  <text x="636" y="274" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#3f3f46">but lower baseline SNR than 3.0 T</text>
+  <text x="636" y="289" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#3f3f46">for ultra-fine fMRI / spectroscopy.</text>
+
+  <text x="24" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#71717a">Sources: Heye et al. (2020), Woolen et al. (2023), Campbell-Washburn et al. (2019), Recht et al. (2020), Philips (2023), Siemens (2024).</text>
+</svg>
