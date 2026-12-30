@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Sustainability | MRI Atlas</title>
+  <meta name="description" content="How hospitals can reduce energy use and contrast waste while protecting image quality.">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top"><div class="shell bar">
+    <a class="brand" href="index.html"><img width="44" height="42" src="assets/mark.svg" alt="">MRI Atlas</a>
+    <nav id="navigation" aria-label="Main">
+      <a href="index.html">Overview</a>
+      <a href="principles.html">How MRI works</a>
+      <a href="clinical-safety.html">Clinical &amp; safety</a>
+      <a href="emerging-ai.html">AI &amp; technology</a>
+      <a href="sustainability.html" aria-current="page">Sustainability</a>
+    </nav>
+    <button class="outline glossary" data-glossary aria-haspopup="dialog"><svg class="i i-book" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg> Glossary</button>
+    <button class="square menu" aria-label="Menu" aria-expanded="false" aria-controls="navigation"><svg class="i i-menu" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M3 7h18M3 17h18"/></svg><svg class="i i-cross" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+  </div></header>
+<main id="main">
+  <header class="page-intro"><div class="shell">
+    <div><a class="crumb" href="index.html#topics">← All topics</a>
+    <h1>Sustainability</h1><p>How hospitals can reduce energy use and contrast waste while protecting image quality.</p></div>
+    <img class="art" src="assets/sustainability.svg" alt="" width="340" height="174">
+  </div></header>
+  <div class="shell article">
+    <aside><nav aria-label="On this page"><strong>On this page</strong>
+      <a href="#footprint">The footprint of a scan</a>
+      <a href="#sec-practice">Energy between appointments</a>
+      <a href="#sec-sdg12">Contrast and water quality</a>
+      <a href="#sec-rec">Priorities for hospitals</a>
+      <a href="#sources">References</a>
+    </nav></aside>
+    <article>
+      <section id="footprint"><h2>The footprint of a scan</h2>
+    <p>Electricity use continues between patients. At a Swiss university hospital, MRI scanners averaged <strong>19.9 kWh per examination</strong> and 134,037 kWh per scanner per year. The audit counted electricity used across scanner operating states. <a class="cite" href="#ref-2" aria-label="Reference 2">[2]</a></p>
+    <div class="lab">
+      <h3>Compare estimated emissions</h3>
+      <p>Adjust the number of examinations to compare the mean emissions reported in an Australian hospital study. <a class="cite" href="#ref-1" aria-label="Reference 1">[1]</a></p>
+      <label for="exams">Examinations <output id="count">10</output></label>
+      <input type="range" id="exams" min="1" max="100" step="1" value="10">
+      <div class="compare"><span>MRI</span><meter min="0" max="17.5" value="17.5" aria-label="MRI kg CO2 equivalent per scan"></meter><output>175 kg</output></div>
+      <div class="compare"><span>CT</span><meter min="0" max="17.5" value="9.2" aria-label="CT kg CO2 equivalent per scan"></meter><output>92 kg</output></div>
+      <div class="compare"><span>Ultrasound</span><meter min="0" max="17.5" value="0.5" aria-label="Ultrasound kg CO2 equivalent per scan"></meter><output>5 kg</output></div>
+      <p>Totals in kg CO<sub>2</sub> equivalent use 17.5 kg for MRI, 9.2 kg for CT and 0.5 kg for ultrasound per scan. Actual emissions vary with the local electricity mix and scanner use. These tests have different clinical purposes.</p>
+    </div></section>
+      <section id="sec-practice"><h2>Energy between appointments</h2>
+    <p>Woolen and colleagues monitored four outpatient scanners for 39 days. They classified 72% to 91% of energy use as nonproductive. The projected annual electricity demand ranged from 82.7 to 171.1 MWh per scanner. <a class="cite" href="#ref-3" aria-label="Reference 3">[3]</a></p>
+    <p>For a 12-hour overnight period, switching from idle to off mode reduced consumption by 25% to 33%. The authors estimated annual savings of 12.3 to 21.0 MWh, or USD 1,717 to 2,943 per scanner at their electricity price. A dedicated power-save mode reduced consumption by a further 22% to 28% compared with off mode. <a class="cite" href="#ref-3" aria-label="Reference 3">[3]</a></p>
+    <p class="note">Off mode refers to a supported operating state. The magnetic field may remain active. Staff must follow the site’s safety procedures and equipment guidance, including cooling and emergency access requirements. <a class="cite" href="#ref-8" aria-label="Reference 8">[8]</a></p>
+    <p>Newer sealed designs also reduce the initial helium inventory. A purchasing decision should account for installation costs, service access, clinical workload and image quality at the proposed field strength. <a class="cite" href="#ref-6" aria-label="Reference 6">[6]</a> <a class="cite" href="#ref-12" aria-label="Reference 12">[12]</a> <a class="cite" href="#ref-13" aria-label="Reference 13">[13]</a></p></section>
+      <section id="sec-sdg12"><h2>Contrast and water quality</h2>
+    <p>Patients excrete gadolinium-based contrast agents in urine. Conventional wastewater treatment can leave residues in surface water. Reviewing the clinical need for contrast and limiting unused doses can reduce waste. Clinical teams must assess the risks and benefits for each patient. <a class="cite" href="#ref-4" aria-label="Reference 4">[4]</a> <a class="cite" href="#ref-9" aria-label="Reference 9">[9]</a></p>
+    <h3>What collection studies can tell us</h3>
+    <p>In the GREENWATER study, participants stayed up to 60 minutes to provide their first urine sample. Among the 210 participants who received gadolinium-based agents, the median recovery rate was 12.9%. The approach requires time, collection facilities and a route for disposal. <a class="cite" href="#ref-5" aria-label="Reference 5">[5]</a> <a class="cite" href="#ref-20" aria-label="Reference 20">[20]</a></p>
+    <figure id="fig-4-1"><a href="assets/diagrams/mri-sdg12-energy.svg" target="_blank" rel="noopener"><img src="assets/diagrams/mri-sdg12-energy.svg" loading="lazy" alt="Emissions per scan and two approaches to reducing waste. Open the diagram at full size."></a><figcaption>Figure 4.1. Emissions per scan and two approaches to reducing waste. <a href="assets/diagrams/mri-sdg12-energy.svg" target="_blank" rel="noopener">Enlarge ↗</a></figcaption></figure></section>
+      <section id="sec-rec"><h2>Priorities for hospitals</h2>
+    <p>UN Sustainable Development Goal 12 covers responsible resource use, chemical management and waste prevention. Three practical questions connect those targets to MRI. <a class="cite" href="#ref-10" aria-label="Reference 10">[10]</a></p>
+    <ul><li><strong>Where does energy go?</strong> Compare electricity per examination and overnight demand across units with similar workloads. Check emergency readiness before changing schedules.</li>
+    <li><strong>Which scans need repeating?</strong> Record reasons for repeated sequences and review patient comfort and communication. Validate faster protocols against the existing clinical examination. <a class="cite" href="#ref-7" aria-label="Reference 7">[7]</a></li>
+    <li><strong>What will a replacement cost over time?</strong> Compare helium inventory, cooling demand and maintenance with the local need for specialised imaging. Include the cost of travel if patients would need referral elsewhere.</li></ul></section>
+      <section id="sources"><h2>References</h2>
+        <ul class="refs">
+          <li id="ref-1"><strong>[1]</strong> McAlister, S., McGain, F., Breth-Petersen, M., Story, D., Charlesworth, K., Ison, G., &amp; Barratt, A. (2022). The carbon footprint of hospital diagnostic imaging in Australia. <em>The Lancet Regional Health - Western Pacific</em>, 24, 100459. <a href="https://doi.org/10.1016/j.lanwpc.2022.100459" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.lanwpc.2022.100459</a></li>
+          <li id="ref-2"><strong>[2]</strong> Heye, T., Knoerl, R., Wehrle, T., Mangold, D., Cerminara, A., Loser, M., Plumeyer, M., Degen, M., Lüthy, R., Brodbeck, D., &amp; Merkle, E. (2020). The energy consumption of radiology: Energy- and cost-saving opportunities for CT and MRI operation. <em>Radiology</em>, 295(3), 593-605. <a href="https://doi.org/10.1148/radiol.2020192084" target="_blank" rel="noopener noreferrer">https://doi.org/10.1148/radiol.2020192084</a></li>
+          <li id="ref-3"><strong>[3]</strong> Woolen, S. A., Becker, A. E., Martin, A. J., Knoerl, R., Lam, V., Folsom, J., Eusemann, C., Hess, C. P., &amp; Deshpande, V. (2023). Ecodesign and operational strategies to reduce the carbon footprint of MRI for energy cost savings. <em>Radiology</em>, 307(4), e230441. <a href="https://doi.org/10.1148/radiol.230441" target="_blank" rel="noopener noreferrer">https://doi.org/10.1148/radiol.230441</a></li>
+          <li id="ref-4"><strong>[4]</strong> Dekker, H. M., Stroomberg, G. J., Van der Molen, A. J., &amp; Prokop, M. (2024). Review of strategies to reduce the contamination of the water environment by gadolinium-based contrast agents. <em>Insights into Imaging</em>, 15(1), 62. <a href="https://doi.org/10.1186/s13244-024-01626-7" target="_blank" rel="noopener noreferrer">https://doi.org/10.1186/s13244-024-01626-7</a></li>
+          <li id="ref-5"><strong>[5]</strong> Zanardo, M., Cozzi, A., Cardani, R., et al. (2023). Reducing contrast agent residuals in hospital wastewater: The GREENWATER study protocol. <em>European Radiology Experimental</em>, 7(1), 27. <a href="https://doi.org/10.1186/s41747-023-00337-w" target="_blank" rel="noopener noreferrer">https://doi.org/10.1186/s41747-023-00337-w</a></li>
+          <li id="ref-6"><strong>[6]</strong> Campbell-Washburn, A. E., Ramasawmy, R., Restivo, M. C., Bhattacharya, I., Basar, B., Herzka, D. A., et al. (2019). Opportunities in interventional and diagnostic imaging by using high-performance low-field-strength MRI. <em>Radiology</em>, 293(2), 384-393. <a href="https://doi.org/10.1148/radiol.2019190452" target="_blank" rel="noopener noreferrer">https://doi.org/10.1148/radiol.2019190452</a></li>
+          <li id="ref-7"><strong>[7]</strong> Recht, M. P., Zbontar, J., Sodickson, D. K., Knoll, F., Yakubova, N., &amp; Sriram, A. (2020). Using deep learning to accelerate knee MRI at 3 T: Results of an interchangeability study. <em>American Journal of Roentgenology</em>, 215(6), 1421-1429. <a href="https://doi.org/10.2214/AJR.20.23313" target="_blank" rel="noopener noreferrer">https://doi.org/10.2214/AJR.20.23313</a></li>
+          <li id="ref-8"><strong>[8]</strong> <a href="https://cs.acr.org/-/media/ACR/Files/Radiology-Safety/MR-Safety/Manual-on-MR-Safety.pdf">American College of Radiology. ACR Manual on MR Safety, 2024 (PDF).</a></li>
+          <li id="ref-9"><strong>[9]</strong> <a href="https://www.acr.org/clinical-resources/clinical-tools-and-reference/contrast-manual">American College of Radiology. Manual on Contrast Media.</a></li>
+          <li id="ref-10"><strong>[10]</strong> United Nations Department of Economic and Social Affairs (UN DESA). (2024). <em>Goal 12: Ensure sustainable consumption and production patterns (Targets 12.2, 12.4, 12.5)</em>. <a href="https://sdgs.un.org/goals/goal12" target="_blank" rel="noopener noreferrer">https://sdgs.un.org/goals/goal12</a></li>
+          <li id="ref-12"><strong>[12]</strong> <a href="https://www.philips.com/c-dam/b2bhc/pl/green-hospitals/philips-mr-systems-sustainability-brochure.pdf#page=5">Philips. BlueSeal magnet and helium use (manufacturer brochure, PDF).</a></li>
+          <li id="ref-13"><strong>[13]</strong> <a href="https://www.siemens-healthineers.com/en-uk/press-room/press-features/magnetom-flow">Siemens Healthineers. MAGNETOM Flow and DryCool (manufacturer specifications).</a></li>
+          <li id="ref-20"><strong>[20]</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/39480535/">GREENWATER study. Patient participation and recovery of injected contrast agents.</a></li>
+        </ul>
+      </section>
+      <nav class="next" aria-label="Next topic"><a href="index.html#topics">All topics</a><a href="index.html">Back to overview <svg class="i i-arrow" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></nav>
+    </article>
+  </div>
+</main>
+<footer><div class="shell foot">
+    <a class="brand" href="index.html"><img width="44" height="42" src="assets/mark.svg" alt="">MRI Atlas</a>
+    <p>For education only. Ask your care team about your own scan.</p>
+    <a href="#top">Back to top ↑</a>
+  </div></footer>
+  <dialog id="terms" aria-labelledby="terms-title">
+    <div class="dialog-head"><h2 id="terms-title">MRI glossary</h2><button class="square" data-close aria-label="Close glossary"><svg class="i i-cross" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+    <label class="search"><svg class="i i-search" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0zm-2 5 6 6"/></svg><input type="search" placeholder="Search terms and definitions" aria-label="Search glossary" autofocus></label>
+    <div class="definitions" tabindex="0"><dl></dl><p hidden role="status">No matching terms. Try “magnet” or “BOLD”.</p></div>
+  </dialog>
+</body>
+</html>
+

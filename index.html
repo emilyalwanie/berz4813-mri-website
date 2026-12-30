@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Inside MRI &amp; fMRI | MRI Atlas</title>
+  <meta name="description" content="Explore magnetic resonance imaging with an interactive brain scan and guides to MRI, fMRI, clinical safety, AI and sustainability.">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top"><div class="shell bar">
+    <a class="brand" href="index.html"><img width="44" height="42" src="assets/mark.svg" alt="">MRI Atlas</a>
+    <nav id="navigation" aria-label="Main">
+      <a href="index.html" aria-current="page">Overview</a>
+      <a href="principles.html">How MRI works</a>
+      <a href="clinical-safety.html">Clinical &amp; safety</a>
+      <a href="emerging-ai.html">AI &amp; technology</a>
+      <a href="sustainability.html">Sustainability</a>
+    </nav>
+    <button class="outline glossary" data-glossary aria-haspopup="dialog"><svg class="i i-book" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg> Glossary</button>
+    <button class="square menu" aria-label="Menu" aria-expanded="false" aria-controls="navigation"><svg class="i i-menu" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M3 7h18M3 17h18"/></svg><svg class="i i-cross" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+  </div></header>
+<main id="main">
+  <section class="intro"><div class="shell hero">
+    <div class="copy">
+      <div class="kicker">Magnetic resonance imaging</div>
+      <h1>Inside MRI<br><span>&amp; fMRI</span></h1>
+      <p>Explore how magnetic fields reveal the body’s structure and how functional MRI shows the brain at work.</p>
+      <div class="actions"><a class="primary" href="#topics">Explore topics <svg class="i i-down" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+      <button class="secondary" id="tour"><svg class="i i-play" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M7 4 20 12 7 20Z"/></svg> Play scan</button></div>
+    </div>
+    <div class="mount">
+  <div id="viewer">
+    <div class="screen">
+      <div class="ticks" aria-hidden="true"></div>
+      <div class="plate">
+        <img id="slice" src="assets/scan/s34.webp" width="466" height="466" alt="Sagittal brain MRI template, slice 34 of 61" fetchpriority="high">
+      </div>
+      <div class="crosshair" aria-hidden="true"></div>
+      <div class="instrument">
+        <label class="plane"><svg class="i i-layers" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M2 8 12 3 22 8 12 13Z M2 12 12 17 22 12M2 16 12 21 22 16"/></svg><select id="plane" aria-label="Scan plane"><option value="s">Sagittal</option><option value="a">Axial</option><option value="c">Coronal</option></select><svg class="i i-chevron" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
+        <button class="square expand" aria-label="Expand viewer"><svg class="i i-expand" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M4 15v5h5m11-5v5h-5"/></svg><svg class="i i-cross" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+      </div>
+      <span class="orientation left">A</span><span class="orientation right">P</span>
+      <span class="sequence">T1-WEIGHTED</span>
+      <button class="reset" aria-label="Reset scan" title="Reset scan"><svg class="i i-reset" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M3 4v6h6M3.5 10a9 9 0 1 1 1 7"/></svg></button>
+    </div>
+    <div class="controls">
+      <button class="play" aria-label="Play scan" title="Play scan"><svg class="i i-play" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M7 4 20 12 7 20Z"/></svg><svg class="i i-pause" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button>
+      <input id="position" aria-label="Brain slice" type="range" min="1" max="61" value="34">
+      <label for="position">Slice <output id="number">34</output> / 61</label>
+    </div>
+  </div></div>
+    <dialog id="expanded" aria-label="Brain scan viewer"><div id="large"></div>
+      <p id="explain">Sagittal slices show a side view. Move the slider to travel from left to right.</p>
+    </dialog>
+  </div></section>
+  <section class="shell topics" id="topics">
+    <h2>Explore topics</h2>
+    <div class="cards">
+      <a class="topic" href="principles.html"><img class="art" src="assets/principles.svg" alt="" width="340" height="174"><div class="topic-copy"><h3>How MRI works <svg class="i i-up" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></h3><p>How magnets and radio waves produce images, and how fMRI tracks changes in blood oxygen.</p></div></a>
+      <a class="topic" href="clinical-safety.html"><img class="art" src="assets/clinical-safety.svg" alt="" width="340" height="174"><div class="topic-copy"><h3>Clinical &amp; safety <svg class="i i-up" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></h3><p>What MRI can show, why screening matters and what to expect in the scanner.</p></div></a>
+      <a class="topic" href="emerging-ai.html"><img class="art" src="assets/emerging-ai.svg" alt="" width="340" height="174"><div class="topic-copy"><h3>AI &amp; technology <svg class="i i-up" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></h3><p>How deep learning reconstructs scans and newer magnets use less helium.</p></div></a>
+      <a class="topic" href="sustainability.html"><img class="art" src="assets/sustainability.svg" alt="" width="340" height="174"><div class="topic-copy"><h3>Sustainability <svg class="i i-up" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></h3><p>How hospitals can reduce energy use and contrast waste while protecting image quality.</p></div></a>
+    </div>
+  </section>
+  <section class="shell credits" id="sources">
+    <h2>About the scan</h2>
+    <p>The viewer shows 61 selected slices in each of three planes, rendered in blue from an averaged T1-weighted MRI template. Use the plane menu to switch views, then drag the slider or play the series.</p>
+    <p>Source: Fonov et al., <a href="https://github.com/templateflow/tpl-MNI152NLin2009bAsym">ICBM 152 nonlinear asymmetric template, 2009b</a>, distributed by TemplateFlow. <a href="assets/scan/LICENSE.txt">McGill University licence</a>.</p>
+  </section>
+</main>
+<footer><div class="shell foot">
+    <a class="brand" href="index.html"><img width="44" height="42" src="assets/mark.svg" alt="">MRI Atlas</a>
+    <p>For education only. Ask your care team about your own scan.</p>
+    <a href="#top">Back to top ↑</a>
+  </div></footer>
+  <dialog id="terms" aria-labelledby="terms-title">
+    <div class="dialog-head"><h2 id="terms-title">MRI glossary</h2><button class="square" data-close aria-label="Close glossary"><svg class="i i-cross" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+    <label class="search"><svg class="i i-search" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0zm-2 5 6 6"/></svg><input type="search" placeholder="Search terms and definitions" aria-label="Search glossary" autofocus></label>
+    <div class="definitions" tabindex="0"><dl></dl><p hidden role="status">No matching terms. Try “magnet” or “BOLD”.</p></div>
+  </dialog>
+</body>
+</html>
