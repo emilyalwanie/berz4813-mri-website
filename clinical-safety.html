@@ -1,104 +1,86 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';">
-  <title>Clinical Applications, Image Quality &amp; Safety | BERZ4813 MRI &amp; fMRI</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Clinical &amp; safety | MRI Atlas</title>
+  <meta name="description" content="What MRI can show, why screening matters and what to expect in the scanner.">
+  <link rel="icon" href="assets/mark.svg">
   <link rel="stylesheet" href="css/styles.css">
-</head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html">BERZ4813 MRI &amp; fMRI</a>
-      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
-        <a href="index.html">Home</a>
-        <a href="principles.html">Principles &amp; fMRI</a>
-        <a href="clinical-safety.html" aria-current="page">Clinical &amp; Safety</a>
-        <a href="emerging-ai.html">AI &amp; Emerging Tech</a>
-        <a href="sustainability.html">Sustainability &amp; SDG 12</a>
-        <a href="references.html">References</a>
-        <a href="team.html">Team</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main-content">
-    <header class="post-header">
-      <p class="post-meta">Section 2 | Author: Nirosh Nair A/L Thilagar (B122410160, S1/1)</p>
-      <h1>Clinical Applications, Image Quality and Safety Constraints</h1>
-      <p class="post-lead">
-        Where MRI and fMRI deliver clear diagnostic value, what governs image quality and scan duration, and why strict physical, thermal, and contrast safety controls are mandatory.
-      </p>
-    </header>
-
-    <h2 id="sec-clinical">1. Clinical Applications</h2>
-    <h3>1.1 Neuro-Oncology and Pre-Surgical Functional Brain Mapping</h3>
-    <p>
-      Multi-parametric brain MRI (T<sub>1</sub>, T<sub>2</sub>, FLAIR, DWI) delineates tumour boundaries, demyelinating plaques, and hyperacute stroke. Before resecting brain tumours or epileptic foci, clinicians combine structural MRI with task-based BOLD fMRI and DTI tractography to locate eloquent motor and language cortices (Broca and Wernicke areas).
-    </p>
-    <p>
-      <strong>Why MRI/fMRI is appropriate:</strong> Unlike CT, MRI suffers no beam-hardening artifacts from dense skull bone, exposes patients to zero ionising radiation, and maps functional brain areas non-invasively without radiotracers.
-    </p>
-
-    <h3>1.2 Musculoskeletal (MSK), Spine and Cardiac Soft-Tissue Imaging</h3>
-    <p>
-      MRI evaluates anterior cruciate ligament (ACL) and meniscal tears, intervertebral disc herniation with nerve-root compression, and myocardial fibrosis or viability in cardiac MRI.
-    </p>
-    <p>
-      <strong>Why MRI is appropriate:</strong> Adjustable T<sub>1</sub>/T<sub>2</sub> weighting directly separates cartilage, ligaments, bone-marrow oedema, spinal cord parenchyma, and scar tissue that planar X-ray misses and CT differentiates poorly without invasive arthrography.
-    </p>
-
-    <h2 id="sec-quality">2. Image Quality Factors and Artifacts</h2>
-    <ul>
-      <li><strong>Signal-to-Noise Ratio (SNR) and spatial resolution:</strong> SNR scales roughly linearly with static field strength (<em>B</em><sub>0</sub>) and voxel volume, and improves when multi-channel phased-array receiver coils sit close to anatomy. Making voxels smaller improves spatial sharpness but lowers SNR, forcing longer acquisition times unless hardware or AI reconstruction compensates.</li>
-      <li><strong>Common artifacts:</strong> Long exam durations (20 to 60 minutes) make MRI sensitive to patient movement, respiratory, and cardiac ghosting artifacts. Metallic implants and air-tissue boundaries (such as paranasal sinuses) distort the local field (susceptibility artifacts), while fat-water frequency shifts cause chemical-shift misregistration.</li>
-    </ul>
-
-    <figure id="fig-2-1">
-      <img src="assets/diagrams/mri-safety-zones.svg" alt="Two-panel diagram showing left: ACR MRI Safety Zones I through IV from public hallways to the 24/7 always-on magnet room; right: MRI quality trade-off triangle connecting SNR, spatial resolution, and scan time.">
-      <figcaption>
-        <strong>Figure 2.1.</strong> ACR Four-Zone physical safety governance (<a href="references.html#ref-8">ACR, 2024</a>) paired with the MRI SNR, spatial resolution, and scan-time trade-off triangle. Author-created diagram (Nirosh Nair A/L Thilagar, 2026).
-      </figcaption>
-    </figure>
-
-    <h2 id="sec-safety">3. Safety Constraints and Practical Limitations</h2>
-    <div class="note">
-      <p><strong>Mandatory MRI safety controls (<a href="references.html#ref-8">ACR Manual on MR Safety, 2024</a>):</strong></p>
-      <ul>
-        <li><strong>Ferromagnetic projectile ("missile") hazard:</strong> The superconducting <em>B</em><sub>0</sub> magnet stays energised 24 hours a day. Unscreened ferrous items (oxygen cylinders, scissors, wheelchairs) accelerate violently into the bore, requiring strict <strong>ACR Zones I to IV</strong> access control and ferromagnetic detection systems.</li>
-        <li><strong>Implanted medical devices:</strong> Legacy cardiac pacemakers, implantable defibrillators, cochlear implants, ferromagnetic cerebral aneurysm clips, and metallic intraocular fragments risk torque, heating, or malfunction unless verified as MR-Conditional under strict programming rules.</li>
-        <li><strong>RF heating (SAR), nerve stimulation and noise:</strong> Radiofrequency energy warms body tissue and is capped by Specific Absorption Rate (<strong>SAR</strong>, W/kg) limits; conductive skin-to-skin or cable loops can cause RF burns. Rapid gradient switching induces <em>dB/dt</em> peripheral nerve stimulation and acoustic noise exceeding 100 dB, requiring ear protection for every patient.</li>
-        <li><strong>Gadolinium-Based Contrast Agents (GBCAs):</strong> Older linear GBCAs carry nephrogenic systemic fibrosis (NSF) risk in severe kidney impairment and trace tissue retention; modern guidance favours high-stability <strong>macrocyclic GBCAs</strong> with renal screening (<a href="references.html#ref-9">ACR, 2024</a>).</li>
-      </ul>
-    </div>
-
-    <p>
-      <strong>Practical limitations:</strong> Long scan durations limit daily hospital throughput, provoke claustrophobia in some patients, and make MRI unsuitable for unstable emergency trauma patients who require rapid sub-second triage. RF-shielded room construction, cryogen siting, and electricity costs also make MRI costly to install and maintain.
-    </p>
-
-    <div class="fill-in">
-      <p class="fill-in-label">[Author Note (Nirosh Nair A/L Thilagar)]</p>
-      <p>
-       MRI safety screening is essential because the strong magnetic field can interact with metallic objects and certain implanted medical devices, potentially causing serious injuries. I also believe reducing patient movement through proper preparation can prevent repeated scans, saving examination time, electricity and hospital resources. These practices help maintain patient safety while supporting more efficient healthcare services.
-      </p>
-    </div>
-
-    <nav class="post-nav" aria-label="Page navigation">
-      <a href="principles.html">&larr; Previous: Principles &amp; fMRI</a>
-      <a href="emerging-ai.html">Next: AI &amp; Emerging Tech &rarr;</a>
-    </nav>
-  </main>
-
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <p>BERZ4813 Medical Imaging and Image Processing, UTeM FTKEK (2026/2027).</p>
-    </div>
-  </footer>
-
   <script src="js/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top"><div class="shell bar">
+    <a class="brand" href="index.html"><img width="44" height="42" src="assets/mark.svg" alt="">MRI Atlas</a>
+    <nav id="navigation" aria-label="Main">
+      <a href="index.html">Overview</a>
+      <a href="principles.html">How MRI works</a>
+      <a href="clinical-safety.html" aria-current="page">Clinical &amp; safety</a>
+      <a href="emerging-ai.html">AI &amp; technology</a>
+      <a href="sustainability.html">Sustainability</a>
+    </nav>
+    <button class="outline glossary" data-glossary aria-haspopup="dialog"><svg class="i i-book" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg> Glossary</button>
+    <button class="square menu" aria-label="Menu" aria-expanded="false" aria-controls="navigation"><svg class="i i-menu" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M3 7h18M3 17h18"/></svg><svg class="i i-cross" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+  </div></header>
+<main id="main">
+  <header class="page-intro"><div class="shell">
+    <div><a class="crumb" href="index.html#topics">← All topics</a>
+    <h1>Clinical &amp; safety</h1><p>What MRI can show, why screening matters and what to expect in the scanner.</p></div>
+    <img class="art" src="assets/clinical-safety.svg" alt="" width="340" height="174">
+  </div></header>
+  <div class="shell article">
+    <aside><nav aria-label="On this page"><strong>On this page</strong>
+      <a href="#sec-clinical">What clinicians can see</a>
+      <a href="#sec-safety">Before and during a scan</a>
+      <a href="#sec-quality">Image quality and movement</a>
+      <a href="#sources">References</a>
+    </nav></aside>
+    <article>
+      <section id="sec-clinical"><h2>What clinicians can see</h2>
+    <p>MRI can show differences between soft tissues that are difficult to see on a plain X-ray. The clinical question determines which anatomy to scan and how to acquire the images. <a class="cite" href="#ref-15" aria-label="Reference 15">[15]</a> <a class="cite" href="#ref-18" aria-label="Reference 18">[18]</a></p>
+    <h3>Brain and nervous system</h3>
+    <p>Brain MRI can help identify tumours, signs of stroke and changes in white matter. Before surgery, a team may use functional MRI to see how close a lesion lies to regions involved in speech or movement. <a class="cite" href="#ref-17" aria-label="Reference 17">[17]</a> <a class="cite" href="#ref-19" aria-label="Reference 19">[19]</a></p>
+    <h3>Joints, spine and heart</h3>
+    <p>A knee scan can show damage to a meniscus or ligament. Spine MRI can show a disc pressing on a nerve. Cardiac MRI can show the heart moving and help assess its muscle. <a class="cite" href="#ref-7" aria-label="Reference 7">[7]</a> <a class="cite" href="#ref-15" aria-label="Reference 15">[15]</a></p></section>
+      <section id="sec-safety"><h2>Before and during a scan</h2>
+    <p>The magnetic field can remain active between scans. Staff control access to the scanner room and screen people and equipment before entry. <a class="cite" href="#ref-8" aria-label="Reference 8">[8]</a> <a class="cite" href="#ref-18" aria-label="Reference 18">[18]</a></p>
+    <h3>Common safety questions</h3>
+    <details open><summary>What if I have an implant?</summary><p>Tell the MRI team about implants, devices and possible metal fragments before entering the scan area. Bring your device card if available. An MR Conditional device requires specific scanning conditions that staff must check. <a class="cite" href="#ref-18" aria-label="Reference 18">[18]</a></p></details>
+    <details><summary>Why remove metal objects?</summary><p>The magnet can pull certain objects towards the scanner. Other items may heat up or distort the image. Follow staff instructions about clothing, jewellery and electronics. <a class="cite" href="#ref-8" aria-label="Reference 8">[8]</a> <a class="cite" href="#ref-18" aria-label="Reference 18">[18]</a></p></details>
+    <details><summary>Why is the scanner loud?</summary><p>Rapid switching of the gradient coils creates knocking sounds. Use the hearing protection provided. Tell staff immediately if you feel burning, unusual warmth or discomfort. <a class="cite" href="#ref-18" aria-label="Reference 18">[18]</a> <a class="cite" href="#ref-19" aria-label="Reference 19">[19]</a></p></details>
+    <details><summary>Will I need contrast?</summary><p>Some examinations use a gadolinium-based contrast agent to make particular tissues easier to see. Tell the team about kidney problems, pregnancy or previous reactions so they can assess the benefits and risks for your examination. <a class="cite" href="#ref-9" aria-label="Reference 9">[9]</a> <a class="cite" href="#ref-19" aria-label="Reference 19">[19]</a></p></details>
+    <p class="note">Only the MRI team can assess whether a specific device or scan is suitable for you. Contact the imaging centre before your appointment if you have questions.</p></section>
+      <section id="sec-quality"><h2>Image quality and movement</h2>
+    <p>Smaller image elements, called voxels, can reveal finer details. Each contains less tissue, so the signal is weaker. Collecting more measurements can improve the signal-to-noise ratio (SNR), but takes longer. <a class="cite" href="#ref-16" aria-label="Reference 16">[16]</a></p>
+    <p>Movement during a sequence may blur the image or produce repeated outlines. Let staff know if you find it hard to stay still or feel uncomfortable in an enclosed space. <a class="cite" href="#ref-19" aria-label="Reference 19">[19]</a></p>
+    <figure id="fig-2-1"><a href="assets/diagrams/mri-safety-zones.svg" target="_blank" rel="noopener"><img src="assets/diagrams/mri-safety-zones.svg" loading="lazy" alt="The four MRI safety zones and image quality trade-offs. Open the diagram at full size."></a><figcaption>Figure 2.1. The four MRI safety zones and image quality trade-offs. <a href="assets/diagrams/mri-safety-zones.svg" target="_blank" rel="noopener">Enlarge ↗</a></figcaption></figure></section>
+      <section id="sources"><h2>References</h2>
+        <ul class="refs">
+          <li id="ref-7"><strong>[7]</strong> Recht, M. P., Zbontar, J., Sodickson, D. K., Knoll, F., Yakubova, N., &amp; Sriram, A. (2020). Using deep learning to accelerate knee MRI at 3 T: Results of an interchangeability study. <em>American Journal of Roentgenology</em>, 215(6), 1421-1429. <a href="https://doi.org/10.2214/AJR.20.23313" target="_blank" rel="noopener noreferrer">https://doi.org/10.2214/AJR.20.23313</a></li>
+          <li id="ref-8"><strong>[8]</strong> <a href="https://cs.acr.org/-/media/ACR/Files/Radiology-Safety/MR-Safety/Manual-on-MR-Safety.pdf">American College of Radiology. ACR Manual on MR Safety, 2024 (PDF).</a></li>
+          <li id="ref-9"><strong>[9]</strong> <a href="https://www.acr.org/clinical-resources/clinical-tools-and-reference/contrast-manual">American College of Radiology. Manual on Contrast Media.</a></li>
+          <li id="ref-15"><strong>[15]</strong> <a href="https://www.nibib.nih.gov/sites/default/files/2022-05/Fact-Sheet-Magnetic-Resonance-Imaging-MRI.pdf">National Institute of Biomedical Imaging and Bioengineering. Magnetic resonance imaging (PDF).</a></li>
+          <li id="ref-16"><strong>[16]</strong> <a href="https://sipi.usc.edu/reports/pdfs/Originals/USC-SIPI-442.pdf#page=18">University of Southern California. MRI physics, chapter 2 (PDF).</a></li>
+          <li id="ref-17"><strong>[17]</strong> <a href="https://www.radiologyinfo.org/en/info/fmribrain">RadiologyInfo, ACR and RSNA. Functional MRI of the brain.</a></li>
+          <li id="ref-18"><strong>[18]</strong> <a href="https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks">US Food and Drug Administration. MRI benefits and risks.</a></li>
+          <li id="ref-19"><strong>[19]</strong> <a href="https://www.radiologyinfo.org/en/info/mri-brain">RadiologyInfo, ACR and RSNA. Brain MRI.</a></li>
+        </ul>
+      </section>
+      <nav class="next" aria-label="Next topic"><a href="index.html#topics">All topics</a><a href="emerging-ai.html">Next · AI &amp; technology <svg class="i i-arrow" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></nav>
+    </article>
+  </div>
+</main>
+<footer><div class="shell foot">
+    <a class="brand" href="index.html"><img width="44" height="42" src="assets/mark.svg" alt="">MRI Atlas</a>
+    <p>For education only. Ask your care team about your own scan.</p>
+    <a href="#top">Back to top ↑</a>
+  </div></footer>
+  <dialog id="terms" aria-labelledby="terms-title">
+    <div class="dialog-head"><h2 id="terms-title">MRI glossary</h2><button class="square" data-close aria-label="Close glossary"><svg class="i i-cross" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+    <label class="search"><svg class="i i-search" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0zm-2 5 6 6"/></svg><input type="search" placeholder="Search terms and definitions" aria-label="Search glossary" autofocus></label>
+    <div class="definitions" tabindex="0"><dl></dl><p hidden role="status">No matching terms. Try “magnet” or “BOLD”.</p></div>
+  </dialog>
 </body>
 </html>

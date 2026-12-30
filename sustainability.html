@@ -1,137 +1,102 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';">
-  <title>Sustainability, PO6 &amp; SDG 12 | BERZ4813 MRI &amp; fMRI</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Sustainability | MRI Atlas</title>
+  <meta name="description" content="How hospitals can reduce energy use and contrast waste while protecting image quality.">
+  <link rel="icon" href="assets/mark.svg">
   <link rel="stylesheet" href="css/styles.css">
-</head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html">BERZ4813 MRI &amp; fMRI</a>
-      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
-        <a href="index.html">Home</a>
-        <a href="principles.html">Principles &amp; fMRI</a>
-        <a href="clinical-safety.html">Clinical &amp; Safety</a>
-        <a href="emerging-ai.html">AI &amp; Emerging Tech</a>
-        <a href="sustainability.html" aria-current="page">Sustainability &amp; SDG 12</a>
-        <a href="references.html">References</a>
-        <a href="team.html">Team</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main-content" class="wide">
-    <header class="post-header">
-      <p class="post-meta">Section 4 | Author: Premkumar A/L Sivakumar (B122410155)</p>
-      <h1>MRI Sustainability, PO6 Impacts and UN SDG 12 Strategy</h1>
-      <p class="post-lead">
-        Assessing MRI's societal, safety, economic, and environmental impacts under PO6, separating established clinical practices from research proposals, and justifying two safeguarded SDG 12 improvements.
-      </p>
-    </header>
-
-    <h2 id="sec-po6">1. PO6 Four-Pillar Impact Assessment</h2>
-    <ul>
-      <li><strong>People and societal access:</strong> High capital, RF shielding, and quench-pipe siting costs concentrate 1.5 T and 3.0 T MRI scanners in urban hospitals, widening urban-rural diagnostic gaps. Sealed low-helium magnets and modern 0.55 T scanners lower installation barriers and expand equitable clinic access (<a href="references.html#ref-6">Campbell-Washburn et al., 2019</a>).</li>
-      <li><strong>Patient and occupational safety:</strong> MRI removes ionising radiation completely (0 mSv), protecting children and serial follow-up patients, yet requires strict ACR Zone I to IV ferromagnetic access control, implant checks, SAR heating caps, ear protection, and macrocyclic GBCA screening (<a href="references.html#ref-8">ACR, 2024</a>; <a href="references.html#ref-9">ACR, 2024</a>).</li>
-      <li><strong>Economics and lifecycle cost:</strong> Continuous electricity draw is a major recurring hospital cost. In Woolen et al.'s multi-scanner evaluation, turning MRI units off for 12 hours overnight saved USD 1,717 to 2,943 per scanner per year, and adding a dedicated power-save mode saved an additional USD 1,226 to 1,594 per year (<a href="references.html#ref-3">Woolen et al., 2023</a>).</li>
-      <li><strong>Environment and resource depletion:</strong> MRI generates 17.5 kg CO<sub>2</sub>e per scan (<a href="references.html#ref-1">McAlister et al., 2022</a>) and consumes 19.9 kWh per exam (mean 134,037 kWh/year; <a href="references.html#ref-2">Heye et al., 2020</a>), alongside finite liquid helium usage and persistent gadolinium contrast pollution in waterways (<a href="references.html#ref-4">Dekker et al., 2024</a>).</li>
-    </ul>
-
-    <figure id="fig-4-1">
-      <img src="assets/diagrams/mri-sdg12-energy.svg" alt="Two-panel graphic comparing measured MRI emissions (17.5 kg CO2e) against CT (9.2 kg) and Ultrasound (0.5 kg) from McAlister et al. (2022), alongside two MRI SDG 12 improvements covering overnight energy/helium control and gadolinium/repeat-scan stewardship.">
-      <figcaption>
-        <strong>Figure 4.1.</strong> Measured MRI carbon footprint per scan in context (<a href="references.html#ref-1">McAlister et al., 2022</a>) paired with our two prioritized MRI SDG 12 interventions and patient-quality safeguards. Author-created chart (Premkumar A/L Sivakumar, 2026).
-      </figcaption>
-    </figure>
-
-    <h2 id="sec-practice">2. Established Clinical Practices vs. Emerging Proposals</h2>
-    <h3>Established Clinical Practices (Deployed Today)</h3>
-    <ul>
-      <li><strong>Overnight off-mode and vendor power-save modes (SDG 12.2):</strong> Switching MRI systems from idle to off for 12 hours overnight cuts energy by <strong>25% to 33%</strong> (12.3 to 21.0 MWh and 8.7 to 14.9 metric tons CO<sub>2</sub>e saved per scanner per year). Using a dedicated lower-power "power-save" mode overnight reduces consumption by an additional <strong>22% to 28%</strong> (8.8 to 11.4 MWh/year) relative to standard off-mode (<a href="references.html#ref-3">Woolen et al., 2023</a>).</li>
-      <li><strong>Deep-learning accelerated protocols (SDG 12.2, 12.5):</strong> Validated 4-fold accelerated DL knee protocols (<a href="references.html#ref-7">Recht et al., 2020</a>) shorten active gradient/RF scanning, reduce motion-triggered repeat sequences, and raise daily throughput per installed scanner.</li>
-      <li><strong>Sealed low-helium magnets (SDG 12.2):</strong> Commercial 0.7 L to 7 L sealed cryostats eliminate ~1,500 L helium fills and boil-off venting across a scanner's service life (<a href="references.html#ref-12">Philips Healthcare, 2023</a>; <a href="references.html#ref-13">Siemens Healthineers, 2024</a>).</li>
-      <li><strong>Macrocyclic weight-based GBCA protocols (SDG 12.4):</strong> Restricting MRI contrast to clinically justified exams using macrocyclic agents reduces patient retention risk and total gadolinium discharged (<a href="references.html#ref-9">ACR, 2024</a>; <a href="references.html#ref-4">Dekker et al., 2024</a>).</li>
-    </ul>
-
-    <h3>Emerging Proposals (Clinical Pilots &amp; Research)</h3>
-    <ul>
-      <li><strong>Outpatient gadolinium urine-collection bags (GREENWATER):</strong> Prospective clinical trials evaluate providing post-MRI patients with urine-collection bags during the initial hours of peak renal excretion to keep gadolinium out of municipal sewage (<a href="references.html#ref-5">Zanardo et al., 2023</a>; <a href="references.html#ref-4">Dekker et al., 2024</a>).</li>
-      <li><strong>AI virtual low-dose contrast and manganese/iron-oxide alternatives:</strong> Synthesising full contrast enhancement from fractional GBCA doses and developing non-gadolinium paramagnetic agents remain under clinical validation.</li>
-    </ul>
-
-    <h2 id="sec-sdg12">3. Two Concrete MRI Resource/Waste Issues and Two Feasible SDG 12 Improvements</h2>
-    <p>
-      To meet UN SDG 12 (<a href="references.html#ref-10">UN DESA, 2024</a>) without lowering diagnostic accuracy, we evaluate two concrete MRI waste problems and two practical, safeguarded improvements:
-    </p>
-
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th>Criterion</th>
-            <th>Pair 1: Continuous Idle Electricity &amp; Liquid Helium Use (SDG 12.2)</th>
-            <th>Pair 2: Gadolinium Water Pollution, Contrast Waste &amp; Repeat Scans (SDG 12.4, 12.5)</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Concrete Issue</strong></td>
-            <td>Monitored MRI scanners used 82.7 to 171.1 MWh/year, with <strong>72% to 91%</strong> consumed during nonproductive idle or prepared-to-scan states (<a href="references.html#ref-3">Woolen et al., 2023</a>). Legacy superconducting magnets also require ~1,500 L of finite liquid helium vulnerable to boil-off and quench loss.</td>
-            <td>Excreted gadolinium-based contrast agents (GBCAs) pass through municipal sewage treatment into rivers and drinking water (<a href="references.html#ref-4">Dekker et al., 2024</a>). Single-patient contrast vials leave discarded residue and disposable syringes, while patient motion during long 20 to 60 minute scans causes repeat sequences that waste extra electricity.</td>
-          </tr>
-          <tr>
-            <td><strong>Feasible Improvement</strong></td>
-            <td>Activate 12-hour overnight off-mode and vendor power-save modes on existing MRI scanners immediately; deploy validated deep-learning accelerated sequences; require sealed 0.7 to 7 L low-helium magnets in lifecycle replacement tenders.</td>
-            <td>Enforce contrast justification checklists and weight-based macrocyclic GBCA dosing; adopt multi-dose contrast delivery where approved; use DL fast scans and patient comfort coaching to cut motion repeats; evaluate GREENWATER urine-capture pilots.</td>
-          </tr>
-          <tr>
-            <td><strong>Expected Reductions</strong></td>
-            <td>Overnight off-mode saves <strong>25% to 33%</strong> of annual MRI electricity (12.3 to 21.0 MWh/yr and 8.7 to 14.9 t CO<sub>2</sub>e/yr per unit), and power-save mode cuts an extra <strong>22% to 28%</strong> (8.8 to 11.4 MWh/yr; <a href="references.html#ref-3">Woolen et al., 2023</a>). Sealed magnets cut helium inventory from ~1,500 L to 0.7 to 7 L (<a href="references.html#ref-12">refs 12, 13</a>).</td>
-            <td>Strict contrast justification and weight-based dosing reduce injected gadolinium and leftover vial waste directly (<a href="references.html#ref-4">Dekker et al., 2024</a>). Four-fold accelerated DL protocols shorten scan windows (<a href="references.html#ref-7">Recht et al., 2020</a>), cutting motion-related repeat scans and active kWh per patient.</td>
-          </tr>
-          <tr>
-            <td><strong>Operational Limits</strong></td>
-            <td>Sealed cryostats cannot be retrofitted onto legacy magnets, so helium savings follow 10 to 15 year equipment replacement cycles. Emergency tertiary hospitals running 24/7 MRI shifts have smaller overnight off-hours windows.</td>
-            <td>Urine-capture bags depend on outpatient adherence and local collection/recycling logistics (<a href="references.html#ref-5">Zanardo et al., 2023</a>). Contrast cannot be omitted when tumour staging or blood-brain-barrier breakdown evaluation clinically requires GBCA enhancement.</td>
-          </tr>
-          <tr>
-            <td><strong>Patient-Quality Safeguards</strong></td>
-            <td>Automated cryostat pressure and temperature telemetry immediately wakes full cooling if thermal drift occurs, preventing magnet quench. Routine ACR phantom SNR and resolution testing verifies that DL acceleration preserves diagnostic detail.</td>
-            <td>Validated clinical protocols define mandatory contrast indications and minimum enhancement thresholds so diagnostic sensitivity is never compromised. Multi-dose injectors require certified anti-reflux valves and fresh sterile per-patient distal tubing.</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <h2 id="sec-rec">4. Group Conclusion and Justified Recommendations</h2>
-    <div class="fill-in">
-      <p class="fill-in-label">[Student Input: Premkumar A/L Sivakumar (B122410155)]</p>
-      <p>
-      </p>
-      <ul>
-        <li><strong>Immediate hospital actions (0 to 6 months):</strong>In conclusion, MRI and fMRI are essential medical imaging technologies that provide detailed anatomical and functional information without using ionising radiation. However, their high energy consumption, helium requirements and potential environmental impact from gadolinium-based contrast agents highlight the importance of sustainable MRI practices. For immediate hospital actions within 0 to 6 months, hospitals should enable appropriate overnight power-saving modes, review and justify the use of gadolinium-based contrast agents (GBCAs), and monitor repeat-scan rates. These low-cost improvements can reduce unnecessary electricity consumption, medical waste and operational expenses while maintaining patient safety and diagnostic quality. </li>
-        <li><strong>Long-term engineering procurement (1 to 5 years):</strong> For long-term engineering procurement within 1 to 5 years, biomedical engineers should prioritise sealed low-helium MRI systems to reduce dependence on helium resources. Hospitals should also consider AI-accelerated MRI protocols supported by regular phantom quality assurance (QA) testing to maintain image quality and diagnostic accuracy while reducing scanning time. Additionally, 0.55 T MRI systems may be considered for suitable clinical applications based on their performance, installation requirements and lifecycle costs. These technologies should be evaluated based on energy efficiency, maintenance requirements, clinical effectiveness and total cost of ownership before replacing ageing scanners. Overall, these recommendations support UN Sustainable Development Goal 12, particularly Target 12.2 (sustainable management and efficient use of natural resources) and Target 12.5 (waste reduction), promoting a more responsible and sustainable healthcare system</li>
-      </ul>
-    </div>
-
-    <nav class="post-nav" aria-label="Page navigation">
-      <a href="emerging-ai.html">&larr; Previous: AI &amp; Emerging Tech</a>
-      <a href="references.html">Next: References &rarr;</a>
-    </nav>
-  </main>
-
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <p>BERZ4813 Medical Imaging and Image Processing, UTeM FTKEK (2026/2027).</p>
-    </div>
-  </footer>
-
   <script src="js/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top"><div class="shell bar">
+    <a class="brand" href="index.html"><img width="44" height="42" src="assets/mark.svg" alt="">MRI Atlas</a>
+    <nav id="navigation" aria-label="Main">
+      <a href="index.html">Overview</a>
+      <a href="principles.html">How MRI works</a>
+      <a href="clinical-safety.html">Clinical &amp; safety</a>
+      <a href="emerging-ai.html">AI &amp; technology</a>
+      <a href="sustainability.html" aria-current="page">Sustainability</a>
+    </nav>
+    <button class="outline glossary" data-glossary aria-haspopup="dialog"><svg class="i i-book" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg> Glossary</button>
+    <button class="square menu" aria-label="Menu" aria-expanded="false" aria-controls="navigation"><svg class="i i-menu" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M3 7h18M3 17h18"/></svg><svg class="i i-cross" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+  </div></header>
+<main id="main">
+  <header class="page-intro"><div class="shell">
+    <div><a class="crumb" href="index.html#topics">← All topics</a>
+    <h1>Sustainability</h1><p>How hospitals can reduce energy use and contrast waste while protecting image quality.</p></div>
+    <img class="art" src="assets/sustainability.svg" alt="" width="340" height="174">
+  </div></header>
+  <div class="shell article">
+    <aside><nav aria-label="On this page"><strong>On this page</strong>
+      <a href="#footprint">The footprint of a scan</a>
+      <a href="#sec-practice">Energy between appointments</a>
+      <a href="#sec-sdg12">Contrast and water quality</a>
+      <a href="#sec-rec">Priorities for hospitals</a>
+      <a href="#sources">References</a>
+    </nav></aside>
+    <article>
+      <section id="footprint"><h2>The footprint of a scan</h2>
+    <p>Electricity use continues between patients. At a Swiss university hospital, MRI scanners averaged <strong>19.9 kWh per examination</strong> and 134,037 kWh per scanner per year. The audit counted electricity used across scanner operating states. <a class="cite" href="#ref-2" aria-label="Reference 2">[2]</a></p>
+    <div class="lab">
+      <h3>Compare estimated emissions</h3>
+      <p>Adjust the number of examinations to compare the mean emissions reported in an Australian hospital study. <a class="cite" href="#ref-1" aria-label="Reference 1">[1]</a></p>
+      <label for="exams">Examinations <output id="count">10</output></label>
+      <input type="range" id="exams" min="1" max="100" step="1" value="10">
+      <div class="compare"><span>MRI</span><meter min="0" max="17.5" value="17.5" aria-label="MRI kg CO2 equivalent per scan"></meter><output>175 kg</output></div>
+      <div class="compare"><span>CT</span><meter min="0" max="17.5" value="9.2" aria-label="CT kg CO2 equivalent per scan"></meter><output>92 kg</output></div>
+      <div class="compare"><span>Ultrasound</span><meter min="0" max="17.5" value="0.5" aria-label="Ultrasound kg CO2 equivalent per scan"></meter><output>5 kg</output></div>
+      <p>Totals in kg CO<sub>2</sub> equivalent use 17.5 kg for MRI, 9.2 kg for CT and 0.5 kg for ultrasound per scan. Actual emissions vary with the local electricity mix and scanner use. These tests have different clinical purposes.</p>
+    </div></section>
+      <section id="sec-practice"><h2>Energy between appointments</h2>
+    <p>Woolen and colleagues monitored four outpatient scanners for 39 days. They classified 72% to 91% of energy use as nonproductive. The projected annual electricity demand ranged from 82.7 to 171.1 MWh per scanner. <a class="cite" href="#ref-3" aria-label="Reference 3">[3]</a></p>
+    <p>For a 12-hour overnight period, switching from idle to off mode reduced consumption by 25% to 33%. The authors estimated annual savings of 12.3 to 21.0 MWh, or USD 1,717 to 2,943 per scanner at their electricity price. A dedicated power-save mode reduced consumption by a further 22% to 28% compared with off mode. <a class="cite" href="#ref-3" aria-label="Reference 3">[3]</a></p>
+    <p class="note">Off mode refers to a supported operating state. The magnetic field may remain active. Staff must follow the site’s safety procedures and equipment guidance, including cooling and emergency access requirements. <a class="cite" href="#ref-8" aria-label="Reference 8">[8]</a></p>
+    <p>Newer sealed designs also reduce the initial helium inventory. A purchasing decision should account for installation costs, service access, clinical workload and image quality at the proposed field strength. <a class="cite" href="#ref-6" aria-label="Reference 6">[6]</a> <a class="cite" href="#ref-12" aria-label="Reference 12">[12]</a> <a class="cite" href="#ref-13" aria-label="Reference 13">[13]</a></p></section>
+      <section id="sec-sdg12"><h2>Contrast and water quality</h2>
+    <p>Patients excrete gadolinium-based contrast agents in urine. Conventional wastewater treatment can leave residues in surface water. Reviewing the clinical need for contrast and limiting unused doses can reduce waste. Clinical teams must assess the risks and benefits for each patient. <a class="cite" href="#ref-4" aria-label="Reference 4">[4]</a> <a class="cite" href="#ref-9" aria-label="Reference 9">[9]</a></p>
+    <h3>What collection studies can tell us</h3>
+    <p>In the GREENWATER study, participants stayed up to 60 minutes to provide their first urine sample. Among the 210 participants who received gadolinium-based agents, the median recovery rate was 12.9%. The approach requires time, collection facilities and a route for disposal. <a class="cite" href="#ref-5" aria-label="Reference 5">[5]</a> <a class="cite" href="#ref-20" aria-label="Reference 20">[20]</a></p>
+    <figure id="fig-4-1"><a href="assets/diagrams/mri-sdg12-energy.svg" target="_blank" rel="noopener"><img src="assets/diagrams/mri-sdg12-energy.svg" loading="lazy" alt="Emissions per scan and two approaches to reducing waste. Open the diagram at full size."></a><figcaption>Figure 4.1. Emissions per scan and two approaches to reducing waste. <a href="assets/diagrams/mri-sdg12-energy.svg" target="_blank" rel="noopener">Enlarge ↗</a></figcaption></figure></section>
+      <section id="sec-rec"><h2>Priorities for hospitals</h2>
+    <p>UN Sustainable Development Goal 12 covers responsible resource use, chemical management and waste prevention. Three practical questions connect those targets to MRI. <a class="cite" href="#ref-10" aria-label="Reference 10">[10]</a></p>
+    <ul><li><strong>Where does energy go?</strong> Compare electricity per examination and overnight demand across units with similar workloads. Check emergency readiness before changing schedules.</li>
+    <li><strong>Which scans need repeating?</strong> Record reasons for repeated sequences and review patient comfort and communication. Validate faster protocols against the existing clinical examination. <a class="cite" href="#ref-7" aria-label="Reference 7">[7]</a></li>
+    <li><strong>What will a replacement cost over time?</strong> Compare helium inventory, cooling demand and maintenance with the local need for specialised imaging. Include the cost of travel if patients would need referral elsewhere.</li></ul></section>
+      <section id="sources"><h2>References</h2>
+        <ul class="refs">
+          <li id="ref-1"><strong>[1]</strong> McAlister, S., McGain, F., Breth-Petersen, M., Story, D., Charlesworth, K., Ison, G., &amp; Barratt, A. (2022). The carbon footprint of hospital diagnostic imaging in Australia. <em>The Lancet Regional Health - Western Pacific</em>, 24, 100459. <a href="https://doi.org/10.1016/j.lanwpc.2022.100459" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.lanwpc.2022.100459</a></li>
+          <li id="ref-2"><strong>[2]</strong> Heye, T., Knoerl, R., Wehrle, T., Mangold, D., Cerminara, A., Loser, M., Plumeyer, M., Degen, M., Lüthy, R., Brodbeck, D., &amp; Merkle, E. (2020). The energy consumption of radiology: Energy- and cost-saving opportunities for CT and MRI operation. <em>Radiology</em>, 295(3), 593-605. <a href="https://doi.org/10.1148/radiol.2020192084" target="_blank" rel="noopener noreferrer">https://doi.org/10.1148/radiol.2020192084</a></li>
+          <li id="ref-3"><strong>[3]</strong> Woolen, S. A., Becker, A. E., Martin, A. J., Knoerl, R., Lam, V., Folsom, J., Eusemann, C., Hess, C. P., &amp; Deshpande, V. (2023). Ecodesign and operational strategies to reduce the carbon footprint of MRI for energy cost savings. <em>Radiology</em>, 307(4), e230441. <a href="https://doi.org/10.1148/radiol.230441" target="_blank" rel="noopener noreferrer">https://doi.org/10.1148/radiol.230441</a></li>
+          <li id="ref-4"><strong>[4]</strong> Dekker, H. M., Stroomberg, G. J., Van der Molen, A. J., &amp; Prokop, M. (2024). Review of strategies to reduce the contamination of the water environment by gadolinium-based contrast agents. <em>Insights into Imaging</em>, 15(1), 62. <a href="https://doi.org/10.1186/s13244-024-01626-7" target="_blank" rel="noopener noreferrer">https://doi.org/10.1186/s13244-024-01626-7</a></li>
+          <li id="ref-5"><strong>[5]</strong> Zanardo, M., Cozzi, A., Cardani, R., et al. (2023). Reducing contrast agent residuals in hospital wastewater: The GREENWATER study protocol. <em>European Radiology Experimental</em>, 7(1), 27. <a href="https://doi.org/10.1186/s41747-023-00337-w" target="_blank" rel="noopener noreferrer">https://doi.org/10.1186/s41747-023-00337-w</a></li>
+          <li id="ref-6"><strong>[6]</strong> Campbell-Washburn, A. E., Ramasawmy, R., Restivo, M. C., Bhattacharya, I., Basar, B., Herzka, D. A., et al. (2019). Opportunities in interventional and diagnostic imaging by using high-performance low-field-strength MRI. <em>Radiology</em>, 293(2), 384-393. <a href="https://doi.org/10.1148/radiol.2019190452" target="_blank" rel="noopener noreferrer">https://doi.org/10.1148/radiol.2019190452</a></li>
+          <li id="ref-7"><strong>[7]</strong> Recht, M. P., Zbontar, J., Sodickson, D. K., Knoll, F., Yakubova, N., &amp; Sriram, A. (2020). Using deep learning to accelerate knee MRI at 3 T: Results of an interchangeability study. <em>American Journal of Roentgenology</em>, 215(6), 1421-1429. <a href="https://doi.org/10.2214/AJR.20.23313" target="_blank" rel="noopener noreferrer">https://doi.org/10.2214/AJR.20.23313</a></li>
+          <li id="ref-8"><strong>[8]</strong> <a href="https://cs.acr.org/-/media/ACR/Files/Radiology-Safety/MR-Safety/Manual-on-MR-Safety.pdf">American College of Radiology. ACR Manual on MR Safety, 2024 (PDF).</a></li>
+          <li id="ref-9"><strong>[9]</strong> <a href="https://www.acr.org/clinical-resources/clinical-tools-and-reference/contrast-manual">American College of Radiology. Manual on Contrast Media.</a></li>
+          <li id="ref-10"><strong>[10]</strong> United Nations Department of Economic and Social Affairs (UN DESA). (2024). <em>Goal 12: Ensure sustainable consumption and production patterns (Targets 12.2, 12.4, 12.5)</em>. <a href="https://sdgs.un.org/goals/goal12" target="_blank" rel="noopener noreferrer">https://sdgs.un.org/goals/goal12</a></li>
+          <li id="ref-12"><strong>[12]</strong> <a href="https://www.philips.com/c-dam/b2bhc/pl/green-hospitals/philips-mr-systems-sustainability-brochure.pdf#page=5">Philips. BlueSeal magnet and helium use (manufacturer brochure, PDF).</a></li>
+          <li id="ref-13"><strong>[13]</strong> <a href="https://www.siemens-healthineers.com/en-uk/press-room/press-features/magnetom-flow">Siemens Healthineers. MAGNETOM Flow and DryCool (manufacturer specifications).</a></li>
+          <li id="ref-20"><strong>[20]</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/39480535/">GREENWATER study. Patient participation and recovery of injected contrast agents.</a></li>
+        </ul>
+      </section>
+      <nav class="next" aria-label="Next topic"><a href="index.html#topics">All topics</a><a href="index.html">Back to overview <svg class="i i-arrow" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></nav>
+    </article>
+  </div>
+</main>
+<footer><div class="shell foot">
+    <a class="brand" href="index.html"><img width="44" height="42" src="assets/mark.svg" alt="">MRI Atlas</a>
+    <p>For education only. Ask your care team about your own scan.</p>
+    <a href="#top">Back to top ↑</a>
+  </div></footer>
+  <dialog id="terms" aria-labelledby="terms-title">
+    <div class="dialog-head"><h2 id="terms-title">MRI glossary</h2><button class="square" data-close aria-label="Close glossary"><svg class="i i-cross" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+    <label class="search"><svg class="i i-search" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0zm-2 5 6 6"/></svg><input type="search" placeholder="Search terms and definitions" aria-label="Search glossary" autofocus></label>
+    <div class="definitions" tabindex="0"><dl></dl><p hidden role="status">No matching terms. Try “magnet” or “BOLD”.</p></div>
+  </dialog>
 </body>
 </html>
+

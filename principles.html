@@ -1,95 +1,89 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';">
-  <title>Operating Principles &amp; fMRI | BERZ4813 MRI &amp; fMRI</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>How MRI works | MRI Atlas</title>
+  <meta name="description" content="How magnets and radio waves produce images, and how fMRI tracks changes in blood oxygen.">
+  <link rel="icon" href="assets/mark.svg">
   <link rel="stylesheet" href="css/styles.css">
-</head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html">BERZ4813 MRI &amp; fMRI</a>
-      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
-        <a href="index.html">Home</a>
-        <a href="principles.html" aria-current="page">Principles &amp; fMRI</a>
-        <a href="clinical-safety.html">Clinical &amp; Safety</a>
-        <a href="emerging-ai.html">AI &amp; Emerging Tech</a>
-        <a href="sustainability.html">Sustainability &amp; SDG 12</a>
-        <a href="references.html">References</a>
-        <a href="team.html">Team</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main-content">
-    <header class="post-header">
-      <p class="post-meta">Section 1 | Author: Nur Emily Alwanie Binti Muhamad Ikhwan (B122410763)</p>
-      <h1>Operating Principles of Structural MRI and Functional MRI (BOLD)</h1>
-      <p class="post-lead">
-        How superconducting magnetic fields, radiofrequency pulses, spatial gradients, and blood oxygenation changes produce non-ionising anatomical and functional brain images.
-      </p>
-    </header>
-
-    <h2 id="sec-physics">1. How Magnetic Fields and Radiofrequency Signals Form an MRI Image</h2>
-    <p>
-      Magnetic Resonance Imaging exploits the magnetic properties of abundant <strong>hydrogen protons (<sup>1</sup>H)</strong> inside body water and fat without using ionising radiation. Three coordinated electromagnetic subsystems work together during every examination:
-    </p>
-    <ol>
-      <li><strong>Static superconducting magnetic field (<em>B</em><sub>0</sub>, commonly 1.5 T or 3.0 T):</strong> Superconducting niobium-titanium coils cooled near 4.2 K by liquid helium generate a strong uniform magnetic field. Inside <em>B</em><sub>0</sub>, hydrogen proton spins align parallel or anti-parallel to the bore axis and precess at the resonant <strong>Larmor frequency</strong> (63.87 MHz at 1.5 T; 127.74 MHz at 3.0 T).</li>
-      <li><strong>Radiofrequency (RF) excitation (<em>B</em><sub>1</sub>) and tissue relaxation:</strong> A short RF pulse matched to the Larmor frequency tips the net longitudinal magnetisation into the transverse plane. Once the RF pulse stops, spins relax via two independent pathways: <strong>T<sub>1</sub> (spin-lattice longitudinal recovery)</strong> and <strong>T<sub>2</sub> / T<sub>2</sub>* (spin-spin transverse dephasing)</strong>. Precessing transverse magnetisation induces small voltages in receiver coils. Because fat, cerebrospinal fluid (CSF), grey matter, white matter, and tumours differ in T<sub>1</sub> and T<sub>2</sub> times, choosing repetition time (TR) and echo time (TE) generates distinct multi-parametric soft-tissue contrast.</li>
-      <li><strong>Spatial gradient coils (<em>G<sub>x</sub>, G<sub>y</sub>, G<sub>z</sub></em>) and k-space reconstruction:</strong> Rapidly switched linear magnetic gradients slightly vary local field strength across the body, encoding slice position, phase, and frequency into spatial frequency coordinates (<strong>k-space</strong>). Applying an inverse 2D or 3D Fast Fourier Transform (FFT) converts k-space data into cross-sectional anatomical slices.</li>
-    </ol>
-
-    <div class="equation">
-      Larmor Precession: &omega;<sub>0</sub> = &gamma; &middot; B<sub>0</sub> &nbsp;&nbsp;(for <sup>1</sup>H, &gamma; / 2&pi; = 42.58 MHz/T)
-    </div>
-
-    <h2 id="sec-bold">2. What Is Functional MRI (fMRI / BOLD)?</h2>
-    <p>
-      Structural MRI maps anatomy, whereas <strong>functional MRI (fMRI)</strong> maps dynamic brain activity non-invasively using <strong>Blood-Oxygen-Level-Dependent (BOLD)</strong> contrast. When a patient performs a motor, visual, or language task, neural firing in the active cortex triggers <em>neurovascular coupling</em>: local arterial oxygenated blood flow rises faster than metabolic oxygen consumption.
-    </p>
-    <p>
-      The signal change relies on blood's magnetic susceptibility. <strong>Oxyhaemoglobin is diamagnetic</strong> and barely disturbs local magnetic field uniformity, whereas <strong>deoxyhaemoglobin is paramagnetic</strong> and accelerates transverse spin dephasing. As regional blood flow flushes out deoxyhaemoglobin, local field inhomogeneity drops, T<sub>2</sub>* lengthens, and the T<sub>2</sub>*-weighted gradient-echo Echo-Planar Imaging (EPI) signal rises by roughly <strong>1% to 5%</strong>. Statistical comparison between task and rest periods overlays active functional regions onto structural brain images without injecting radiotracers.
-    </p>
-
-    <figure id="fig-1-1">
-      <img src="assets/diagrams/mri-fmri-bold.svg" alt="Two-panel diagram showing left: concentric MRI B0 superconducting magnet, gradient coils, RF coils, and k-space FFT pipeline; right: fMRI BOLD hemodynamic pathway from neural firing to increased oxyhemoglobin and longer T2-star signal.">
-      <figcaption>
-        <strong>Figure 1.1.</strong> Structural MRI subsystems and k-space reconstruction pipeline (left) paired with the fMRI Blood-Oxygen-Level-Dependent (BOLD) neurovascular contrast pathway (right). Author-created diagram (Nur Emily Alwanie Binti Muhamad Ikhwan, 2026).
-      </figcaption>
-    </figure>
-
-    <h2 id="sec-sequences">3. Common Clinical Pulse Sequences</h2>
-    <ul>
-      <li><strong>T<sub>1</sub>-weighted imaging (short TR, short TE):</strong> Fat appears bright and CSF dark; suited for anatomical detail and post-contrast lesion enhancement.</li>
-      <li><strong>T<sub>2</sub>-weighted and FLAIR imaging (long TR, long TE):</strong> Water and tissue oedema appear bright; FLAIR suppresses free CSF signal to reveal periventricular plaques and brain tumours clearly.</li>
-      <li><strong>Diffusion-Weighted Imaging (DWI) and Diffusion Tensor Imaging (DTI):</strong> Tracks random Brownian motion of water molecules to detect hyperacute ischaemic stroke within minutes and map white-matter nerve tracts.</li>
-    </ul>
-
-    <div class="fill-in">
-      <p class="fill-in-label">[Author Note (Nur Emily Alwanie Binti Muhamad Ikhwan)]</p>
-      <p>
-       This section helped me understand how MRI uses magnetic fields, radiofrequency pulses and relaxation processes (T1 and T2) to produce detailed images of the human body. I also learned how BOLD fMRI detects changes in blood oxygenation to identify brain activity, connecting the principles of medical imaging with real clinical applications.
-      </p>
-    </div>
-
-    <nav class="post-nav" aria-label="Page navigation">
-      <a href="index.html">&larr; Home</a>
-      <a href="clinical-safety.html">Next: Clinical Uses &amp; Safety &rarr;</a>
-    </nav>
-  </main>
-
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <p>BERZ4813 Medical Imaging and Image Processing, UTeM FTKEK (2026/2027).</p>
-    </div>
-  </footer>
-
   <script src="js/main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top"><div class="shell bar">
+    <a class="brand" href="index.html"><img width="44" height="42" src="assets/mark.svg" alt="">MRI Atlas</a>
+    <nav id="navigation" aria-label="Main">
+      <a href="index.html">Overview</a>
+      <a href="principles.html" aria-current="page">How MRI works</a>
+      <a href="clinical-safety.html">Clinical &amp; safety</a>
+      <a href="emerging-ai.html">AI &amp; technology</a>
+      <a href="sustainability.html">Sustainability</a>
+    </nav>
+    <button class="outline glossary" data-glossary aria-haspopup="dialog"><svg class="i i-book" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg> Glossary</button>
+    <button class="square menu" aria-label="Menu" aria-expanded="false" aria-controls="navigation"><svg class="i i-menu" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M3 7h18M3 17h18"/></svg><svg class="i i-cross" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+  </div></header>
+<main id="main">
+  <header class="page-intro"><div class="shell">
+    <div><a class="crumb" href="index.html#topics">← All topics</a>
+    <h1>How MRI works</h1><p>How magnets and radio waves produce images, and how fMRI tracks changes in blood oxygen.</p></div>
+    <img class="art" src="assets/principles.svg" alt="" width="340" height="174">
+  </div></header>
+  <div class="shell article">
+    <aside><nav aria-label="On this page"><strong>On this page</strong>
+      <a href="#sec-physics">From magnet to image</a>
+      <a href="#sec-bold">How fMRI maps brain activity</a>
+      <a href="#sec-sequences">Why tissues look different</a>
+      <a href="#sources">References</a>
+    </nav></aside>
+    <article>
+      <section id="sec-physics"><h2>From magnet to image</h2>
+    <p>Magnetic resonance imaging (MRI) uses hydrogen nuclei in water and fat as tiny sources of signal. A scan combines a magnetic field, radio waves and a receiver to build a picture without ionising radiation. <a class="cite" href="#ref-15" aria-label="Reference 15">[15]</a> <a class="cite" href="#ref-16" aria-label="Reference 16">[16]</a></p>
+    <h3>Getting the signal</h3>
+    <p>A strong static field (B<sub>0</sub>) produces a small net alignment of the hydrogen nuclei. Their magnetic moments rotate around the field direction at the Larmor frequency. A radiofrequency pulse at that frequency tips the net magnetisation away from the field. Receiver coils pick up the resulting signal.</p>
+    <div class="lab">
+      <h3>Try a different field strength</h3>
+      <p>Change the magnetic field to see how the hydrogen resonance frequency changes. <a class="cite" href="#ref-16" aria-label="Reference 16">[16]</a></p>
+      <div class="readout"><label for="field">Field <output id="tesla">1.50 T</output></label><output id="frequency" for="field">63.87 MHz</output></div>
+      <input id="field" type="range" min="0.55" max="3" step="0.05" value="1.5">
+      <div class="scale"><span>0.55 T</span><span>3.0 T</span></div>
+      <p>ω<sub>0</sub> = γ · B<sub>0</sub> &nbsp; (for <sup>1</sup>H, γ / 2π = 42.58 MHz/T)</p>
+    </div>
+    <h3>Locating the signal</h3>
+    <p>Gradient coils vary the field across the body. These variations encode position in the frequency and phase of the received signal. The scanner stores these measurements in <strong>k-space</strong>. An inverse Fourier transform converts them into an image. <a class="cite" href="#ref-16" aria-label="Reference 16">[16]</a></p></section>
+      <section id="sec-bold"><h2>How fMRI maps brain activity</h2>
+    <p>Structural MRI shows anatomy. Functional MRI (fMRI) can help locate regions involved in a task, such as tapping a finger. Researchers compare scans acquired during the task with scans acquired at rest. <a class="cite" href="#ref-17" aria-label="Reference 17">[17]</a></p>
+    <p>Active tissue usually receives more oxygenated blood than it consumes. The local concentration of deoxygenated haemoglobin falls, so the magnetic field becomes more uniform. This can increase the T<sub>2</sub>*-weighted signal.</p>
+    <p>This <strong>blood-oxygen-level-dependent (BOLD)</strong> response is an indirect measure of activity. Blood flow and the imaging technique also influence the result. <a class="cite" href="#ref-21" aria-label="Reference 21">[21]</a></p>
+    <figure id="fig-1-1"><a href="assets/diagrams/mri-fmri-bold.svg" target="_blank" rel="noopener"><img src="assets/diagrams/mri-fmri-bold.svg" loading="lazy" alt="MRI hardware and the blood oxygen response. Open the diagram at full size."></a><figcaption>Figure 1.1. MRI hardware and the blood oxygen response. <a href="assets/diagrams/mri-fmri-bold.svg" target="_blank" rel="noopener">Enlarge ↗</a></figcaption></figure></section>
+      <section id="sec-sequences"><h2>Why tissues look different</h2>
+    <p>After the pulse, longitudinal magnetisation recovers (T<sub>1</sub>) and transverse magnetisation decays (T<sub>2</sub>). Tissues recover and decay at different rates. The timing of the pulses and measurements changes which differences stand out. <a class="cite" href="#ref-16" aria-label="Reference 16">[16]</a> <a class="cite" href="#ref-19" aria-label="Reference 19">[19]</a></p>
+    <details open><summary>T1-weighted imaging</summary><p>Fluid around the brain appears dark. The contrast between grey and white matter makes anatomy easier to see. The <a href="index.html">brain viewer</a> uses a T1-weighted template.</p></details>
+    <details><summary>T2-weighted imaging and FLAIR</summary><p>Water often appears bright on T2-weighted images. Fluid-attenuated inversion recovery (FLAIR) suppresses the signal from free fluid so nearby tissue changes can stand out.</p></details>
+    <details><summary>Diffusion imaging</summary><p>Diffusion-weighted imaging (DWI) is sensitive to the motion of water molecules. It can help identify early ischaemic stroke. Diffusion tensor imaging (DTI) estimates preferred directions of water movement in white matter.</p></details></section>
+      <section id="sources"><h2>References</h2>
+        <ul class="refs">
+          <li id="ref-15"><strong>[15]</strong> <a href="https://www.nibib.nih.gov/sites/default/files/2022-05/Fact-Sheet-Magnetic-Resonance-Imaging-MRI.pdf">National Institute of Biomedical Imaging and Bioengineering. Magnetic resonance imaging (PDF).</a></li>
+          <li id="ref-16"><strong>[16]</strong> <a href="https://sipi.usc.edu/reports/pdfs/Originals/USC-SIPI-442.pdf#page=18">University of Southern California. MRI physics, chapter 2 (PDF).</a></li>
+          <li id="ref-17"><strong>[17]</strong> <a href="https://www.radiologyinfo.org/en/info/fmribrain">RadiologyInfo, ACR and RSNA. Functional MRI of the brain.</a></li>
+          <li id="ref-19"><strong>[19]</strong> <a href="https://www.radiologyinfo.org/en/info/mri-brain">RadiologyInfo, ACR and RSNA. Brain MRI.</a></li>
+          <li id="ref-21"><strong>[21]</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/8068525/">Signal physiology in functional MRI of human brain activation.</a></li>
+        </ul>
+      </section>
+      <nav class="next" aria-label="Next topic"><a href="index.html#topics">All topics</a><a href="clinical-safety.html">Next · Clinical &amp; safety <svg class="i i-arrow" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></nav>
+    </article>
+  </div>
+</main>
+<footer><div class="shell foot">
+    <a class="brand" href="index.html"><img width="44" height="42" src="assets/mark.svg" alt="">MRI Atlas</a>
+    <p>For education only. Ask your care team about your own scan.</p>
+    <a href="#top">Back to top ↑</a>
+  </div></footer>
+  <dialog id="terms" aria-labelledby="terms-title">
+    <div class="dialog-head"><h2 id="terms-title">MRI glossary</h2><button class="square" data-close aria-label="Close glossary"><svg class="i i-cross" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+    <label class="search"><svg class="i i-search" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0zm-2 5 6 6"/></svg><input type="search" placeholder="Search terms and definitions" aria-label="Search glossary" autofocus></label>
+    <div class="definitions" tabindex="0"><dl></dl><p hidden role="status">No matching terms. Try “magnet” or “BOLD”.</p></div>
+  </dialog>
 </body>
 </html>
